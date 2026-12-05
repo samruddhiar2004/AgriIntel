@@ -1,0 +1,145 @@
+{
+  "n_farmers": 204,
+  "n_plots": 211,
+  "clustering_features": [
+    "total_farm_area_acre",
+    "elevation_m",
+    "mean_tmax",
+    "mean_vpd",
+    "mean_et",
+    "mean_rainfall_mm",
+    "mean_sm_min1",
+    "irrigation_events_per_100d",
+    "mean_irrig_liters_per_event",
+    "fertilizer_events_per_100d",
+    "mean_n_per_event"
+  ],
+  "missing_values_before_median_imputation": {
+    "total_farm_area_acre": 0,
+    "elevation_m": 0,
+    "mean_tmax": 1,
+    "mean_vpd": 1,
+    "mean_et": 1,
+    "mean_rainfall_mm": 0,
+    "mean_sm_min1": 10,
+    "irrigation_events_per_100d": 0,
+    "mean_irrig_liters_per_event": 0,
+    "fertilizer_events_per_100d": 0,
+    "mean_n_per_event": 0
+  },
+  "k_selection_metrics": [
+    {
+      "k": 3,
+      "silhouette_score": 0.1815,
+      "davies_bouldin_index": 1.6897,
+      "inertia": 1574.31
+    },
+    {
+      "k": 4,
+      "silhouette_score": 0.159,
+      "davies_bouldin_index": 1.6739,
+      "inertia": 1430.67
+    },
+    {
+      "k": 5,
+      "silhouette_score": 0.1643,
+      "davies_bouldin_index": 1.4301,
+      "inertia": 1311.56
+    },
+    {
+      "k": 6,
+      "silhouette_score": 0.1714,
+      "davies_bouldin_index": 1.4045,
+      "inertia": 1197.37
+    }
+  ],
+  "selected_k": 3,
+  "selected_silhouette_score": 0.1815,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "cluster_label": "Cool-Humid / Standard-Irrigation",
+      "farmer_count": 62,
+      "plot_count": 65,
+      "observation_count": 13443,
+      "top_districts": {
+        "Pune": 21,
+        "Sangli": 15,
+        "Kolhapur": 13
+      },
+      "mean_observed_ndvi": 0.554,
+      "ndvi_contributing_farmers": 49,
+      "soil_lab_available_farmers": 39,
+      "centroid": {
+        "total_farm_area_acre": 1.037,
+        "elevation_m": 615.627,
+        "mean_tmax": 31.066,
+        "mean_vpd": 0.96,
+        "mean_et": 2.805,
+        "mean_rainfall_mm": 3.242,
+        "mean_sm_min1": 55.167,
+        "irrigation_events_per_100d": 13.297,
+        "mean_irrig_liters_per_event": 212865.418,
+        "fertilizer_events_per_100d": 3.602,
+        "mean_n_per_event": 2.938
+      }
+    },
+    {
+      "cluster_id": 1,
+      "cluster_label": "Moderate-Climate / High-Irrigation-Cadence / Larger-Holdings",
+      "farmer_count": 89,
+      "plot_count": 92,
+      "observation_count": 21787,
+      "top_districts": {
+        "Dharashiv": 26,
+        "Pune": 23,
+        "Hingoli": 7
+      },
+      "mean_observed_ndvi": 0.4764,
+      "ndvi_contributing_farmers": 89,
+      "soil_lab_available_farmers": 89,
+      "centroid": {
+        "total_farm_area_acre": 2.33,
+        "elevation_m": 569.381,
+        "mean_tmax": 32.923,
+        "mean_vpd": 1.345,
+        "mean_et": 3.074,
+        "mean_rainfall_mm": 2.114,
+        "mean_sm_min1": 54.691,
+        "irrigation_events_per_100d": 23.357,
+        "mean_irrig_liters_per_event": 527647.686,
+        "fertilizer_events_per_100d": 7.207,
+        "mean_n_per_event": 9.947
+      }
+    },
+    {
+      "cluster_id": 2,
+      "cluster_label": "Warm-Arid / High-Irrigation-Cadence",
+      "farmer_count": 53,
+      "plot_count": 54,
+      "observation_count": 10262,
+      "top_districts": {
+        "Pune": 25,
+        "Ahilyanagar": 6,
+        "Dharashiv": 6
+      },
+      "mean_observed_ndvi": 0.4709,
+      "ndvi_contributing_farmers": 43,
+      "soil_lab_available_farmers": 23,
+      "centroid": {
+        "total_farm_area_acre": 0.8,
+        "elevation_m": 567.053,
+        "mean_tmax": 33.698,
+        "mean_vpd": 1.421,
+        "mean_et": 3.128,
+        "mean_rainfall_mm": 1.949,
+        "mean_sm_min1": 55.661,
+        "irrigation_events_per_100d": 20.923,
+        "mean_irrig_liters_per_event": 288485.315,
+        "fertilizer_events_per_100d": 1.299,
+        "mean_n_per_event": 0.789
+      }
+    }
+  ],
+  "governance_note": "Segments describe agro-climatic and input-logging archetypes; no farmer performance rankings are generated because actual yield is absent."
+}

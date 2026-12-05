@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+catboost_info/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Restricted PII lookup & raw dataset containing farmer PII
+data/raw/*.csv
+data/processed/farmer_pii_lookup.csv
+
+# MLflow, DB & large binary model files (JSON analytical summaries retained)
+mlruns/
+mlflow.db
+data/artifacts/**/*.joblib
+data/agriintel_app.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo

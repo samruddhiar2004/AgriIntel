@@ -1,0 +1,555 @@
+{
+  "P1_pest_alert_7d": {
+    "task": "P1_pest_alert_7d",
+    "target_col": "target_pest_alert_next_7d",
+    "n_rows": 31115,
+    "n_farmers": 158,
+    "n_plots": 164,
+    "positive_rate": 0.3682,
+    "chrono_cutoff_date": "2026-06-24",
+    "best_tree_model": "random_forest",
+    "leaderboard": [
+      {
+        "model": "logistic_regression",
+        "chronological_holdout": {
+          "roc_auc": 0.6081,
+          "pr_auc": 0.4899,
+          "brier_score": 0.246,
+          "ece": 0.1366,
+          "f1": 0.2943,
+          "precision": 0.5503,
+          "recall": 0.2008,
+          "positive_rate": 0.3691,
+          "n_samples": 9229
+        },
+        "farmer_grouped_cv": {
+          "roc_auc": 0.634,
+          "pr_auc": 0.5003,
+          "brier_score": 0.2207,
+          "ece": 0.0162,
+          "f1": 0.3049,
+          "precision": 0.5429,
+          "recall": 0.2119,
+          "positive_rate": 0.3682,
+          "n_samples": 31115
+        }
+      },
+      {
+        "model": "random_forest",
+        "chronological_holdout": {
+          "roc_auc": 0.6086,
+          "pr_auc": 0.4607,
+          "brier_score": 0.2261,
+          "ece": 0.0303,
+          "f1": 0.1383,
+          "precision": 0.6018,
+          "recall": 0.0781,
+          "positive_rate": 0.3691,
+          "n_samples": 9229
+        },
+        "farmer_grouped_cv": {
+          "roc_auc": 0.7643,
+          "pr_auc": 0.6716,
+          "brier_score": 0.1926,
+          "ece": 0.0832,
+          "f1": 0.3958,
+          "precision": 0.7921,
+          "recall": 0.2638,
+          "positive_rate": 0.3682,
+          "n_samples": 31115
+        }
+      },
+      {
+        "model": "xgboost",
+        "chronological_holdout": {
+          "roc_auc": 0.5829,
+          "pr_auc": 0.4405,
+          "brier_score": 0.2557,
+          "ece": 0.1559,
+          "f1": 0.1208,
+          "precision": 0.5333,
+          "recall": 0.0681,
+          "positive_rate": 0.3691,
+          "n_samples": 9229
+        },
+        "farmer_grouped_cv": {
+          "roc_auc": 0.7865,
+          "pr_auc": 0.6898,
+          "brier_score": 0.1783,
+          "ece": 0.0332,
+          "f1": 0.5615,
+          "precision": 0.7216,
+          "recall": 0.4595,
+          "positive_rate": 0.3682,
+          "n_samples": 31115
+        }
+      },
+      {
+        "model": "catboost",
+        "chronological_holdout": {
+          "roc_auc": 0.536,
+          "pr_auc": 0.4024,
+          "brier_score": 0.2591,
+          "ece": 0.1468,
+          "f1": 0.102,
+          "precision": 0.4485,
+          "recall": 0.0575,
+          "positive_rate": 0.3691,
+          "n_samples": 9229
+        },
+        "farmer_grouped_cv": {
+          "roc_auc": 0.7775,
+          "pr_auc": 0.6756,
+          "brier_score": 0.1824,
+          "ece": 0.0388,
+          "f1": 0.5414,
+          "precision": 0.712,
+          "recall": 0.4368,
+          "positive_rate": 0.3682,
+          "n_samples": 31115
+        }
+      }
+    ],
+    "global_shap_top15": [
+      {
+        "feature": "vpd_mean_7d",
+        "mean_abs_shap": 0.02781
+      },
+      {
+        "feature": "t_min",
+        "mean_abs_shap": 0.01647
+      },
+      {
+        "feature": "et_sum_7d",
+        "mean_abs_shap": 0.01617
+      },
+      {
+        "feature": "temp_range",
+        "mean_abs_shap": 0.01565
+      },
+      {
+        "feature": "days_since_satellite_obs",
+        "mean_abs_shap": 0.01531
+      },
+      {
+        "feature": "et",
+        "mean_abs_shap": 0.01393
+      },
+      {
+        "feature": "rain_sum_7d",
+        "mean_abs_shap": 0.01286
+      },
+      {
+        "feature": "soil_ph",
+        "mean_abs_shap": 0.01187
+      },
+      {
+        "feature": "elevation_m",
+        "mean_abs_shap": 0.01064
+      },
+      {
+        "feature": "tmax_mean_7d",
+        "mean_abs_shap": 0.01008
+      },
+      {
+        "feature": "h_max",
+        "mean_abs_shap": 0.00915
+      },
+      {
+        "feature": "day_after_planting_dap",
+        "mean_abs_shap": 0.00788
+      },
+      {
+        "feature": "h_min",
+        "mean_abs_shap": 0.00709
+      },
+      {
+        "feature": "t_max",
+        "mean_abs_shap": 0.00674
+      },
+      {
+        "feature": "gdd",
+        "mean_abs_shap": 0.00638
+      }
+    ]
+  },
+  "P2_pest_family": {
+    "task": "P2_pest_family",
+    "n_rows": 4556,
+    "n_farmers": 158,
+    "classes": [
+      "Aphids",
+      "Borer",
+      "Mite",
+      "Mosaic",
+      "Other_Sugarcane_Disease",
+      "Pyrilla",
+      "Whitefly",
+      "Woolly_Aphid",
+      "Yellow_Leaf"
+    ],
+    "chrono_cutoff_date": "2026-07-07",
+    "best_tree_model": "random_forest",
+    "leaderboard": [
+      {
+        "model": "logistic_regression",
+        "chronological_holdout": {
+          "macro_f1": 0.0933,
+          "accuracy": 0.1759,
+          "n_samples": 904
+        },
+        "farmer_grouped_cv": {
+          "macro_f1": 0.0974,
+          "weighted_f1": 0.1571,
+          "accuracy": 0.2395,
+          "top2_accuracy": 0.3995,
+          "n_samples": 4556
+        }
+      },
+      {
+        "model": "random_forest",
+        "chronological_holdout": {
+          "macro_f1": 0.1197,
+          "accuracy": 0.1659,
+          "n_samples": 904
+        },
+        "farmer_grouped_cv": {
+          "macro_f1": 0.1658,
+          "weighted_f1": 0.1943,
+          "accuracy": 0.1993,
+          "top2_accuracy": 0.3745,
+          "n_samples": 4556
+        }
+      },
+      {
+        "model": "xgboost",
+        "chronological_holdout": {
+          "macro_f1": 0.0914,
+          "accuracy": 0.167,
+          "n_samples": 904
+        },
+        "farmer_grouped_cv": {
+          "macro_f1": 0.1278,
+          "weighted_f1": 0.1888,
+          "accuracy": 0.2515,
+          "top2_accuracy": 0.408,
+          "n_samples": 4556
+        }
+      },
+      {
+        "model": "catboost",
+        "chronological_holdout": {
+          "macro_f1": 0.1154,
+          "accuracy": 0.1416,
+          "n_samples": 904
+        },
+        "farmer_grouped_cv": {
+          "macro_f1": 0.1546,
+          "weighted_f1": 0.1652,
+          "accuracy": 0.1615,
+          "top2_accuracy": 0.3165,
+          "n_samples": 4556
+        }
+      }
+    ]
+  },
+  "P3_weather_moisture_stress_7d": {
+    "task": "P3_weather_moisture_stress_7d",
+    "target_col": "target_stress_next_7d",
+    "n_rows": 41841,
+    "n_farmers": 202,
+    "n_plots": 209,
+    "positive_rate": 0.28,
+    "chrono_cutoff_date": "2026-05-23",
+    "best_tree_model": "catboost",
+    "leaderboard": [
+      {
+        "model": "logistic_regression",
+        "chronological_holdout": {
+          "roc_auc": 0.9091,
+          "pr_auc": 0.7458,
+          "brier_score": 0.0959,
+          "ece": 0.0628,
+          "f1": 0.6808,
+          "precision": 0.6458,
+          "recall": 0.7198,
+          "positive_rate": 0.1959,
+          "n_samples": 17602
+        },
+        "farmer_grouped_cv": {
+          "roc_auc": 0.9129,
+          "pr_auc": 0.832,
+          "brier_score": 0.1003,
+          "ece": 0.0058,
+          "f1": 0.7329,
+          "precision": 0.7922,
+          "recall": 0.6819,
+          "positive_rate": 0.28,
+          "n_samples": 41841
+        }
+      },
+      {
+        "model": "random_forest",
+        "chronological_holdout": {
+          "roc_auc": 0.9376,
+          "pr_auc": 0.8559,
+          "brier_score": 0.0769,
+          "ece": 0.0847,
+          "f1": 0.7442,
+          "precision": 0.7119,
+          "recall": 0.7796,
+          "positive_rate": 0.1959,
+          "n_samples": 17602
+        },
+        "farmer_grouped_cv": {
+          "roc_auc": 0.9454,
+          "pr_auc": 0.8937,
+          "brier_score": 0.0794,
+          "ece": 0.0266,
+          "f1": 0.7915,
+          "precision": 0.8516,
+          "recall": 0.7392,
+          "positive_rate": 0.28,
+          "n_samples": 41841
+        }
+      },
+      {
+        "model": "xgboost",
+        "chronological_holdout": {
+          "roc_auc": 0.9401,
+          "pr_auc": 0.8575,
+          "brier_score": 0.0823,
+          "ece": 0.0774,
+          "f1": 0.7303,
+          "precision": 0.6604,
+          "recall": 0.8167,
+          "positive_rate": 0.1959,
+          "n_samples": 17602
+        },
+        "farmer_grouped_cv": {
+          "roc_auc": 0.9458,
+          "pr_auc": 0.8945,
+          "brier_score": 0.0785,
+          "ece": 0.0051,
+          "f1": 0.7946,
+          "precision": 0.8479,
+          "recall": 0.7476,
+          "positive_rate": 0.28,
+          "n_samples": 41841
+        }
+      },
+      {
+        "model": "catboost",
+        "chronological_holdout": {
+          "roc_auc": 0.9413,
+          "pr_auc": 0.8592,
+          "brier_score": 0.0775,
+          "ece": 0.0682,
+          "f1": 0.7472,
+          "precision": 0.6956,
+          "recall": 0.8071,
+          "positive_rate": 0.1959,
+          "n_samples": 17602
+        },
+        "farmer_grouped_cv": {
+          "roc_auc": 0.9454,
+          "pr_auc": 0.8928,
+          "brier_score": 0.0789,
+          "ece": 0.0079,
+          "f1": 0.7913,
+          "precision": 0.8457,
+          "recall": 0.7434,
+          "positive_rate": 0.28,
+          "n_samples": 41841
+        }
+      }
+    ],
+    "global_shap_top15": [
+      {
+        "feature": "sm_min1_clean",
+        "mean_abs_shap": 0.69865
+      },
+      {
+        "feature": "sm_max1",
+        "mean_abs_shap": 0.66508
+      },
+      {
+        "feature": "sm_min1_mean_7d",
+        "mean_abs_shap": 0.3545
+      },
+      {
+        "feature": "et_sum_7d",
+        "mean_abs_shap": 0.22678
+      },
+      {
+        "feature": "h_min",
+        "mean_abs_shap": 0.1953
+      },
+      {
+        "feature": "h_max",
+        "mean_abs_shap": 0.19512
+      },
+      {
+        "feature": "day_after_planting_dap",
+        "mean_abs_shap": 0.17073
+      },
+      {
+        "feature": "vpd",
+        "mean_abs_shap": 0.16849
+      },
+      {
+        "feature": "tmax_mean_7d",
+        "mean_abs_shap": 0.14802
+      },
+      {
+        "feature": "irrigation_sum_14d",
+        "mean_abs_shap": 0.13283
+      },
+      {
+        "feature": "vpd_mean_7d",
+        "mean_abs_shap": 0.13255
+      },
+      {
+        "feature": "t_max",
+        "mean_abs_shap": 0.1226
+      },
+      {
+        "feature": "available_potassium_kg_ha",
+        "mean_abs_shap": 0.09853
+      },
+      {
+        "feature": "ndmi_last_observed",
+        "mean_abs_shap": 0.07499
+      },
+      {
+        "feature": "hmax_mean_7d",
+        "mean_abs_shap": 0.07397
+      }
+    ]
+  },
+  "P4_anomaly_detection": {
+    "task": "P4_anomaly_detection",
+    "features": [
+      "t_max",
+      "t_min",
+      "h_max",
+      "vpd",
+      "et",
+      "rainfall_mm",
+      "sm_min1_clean",
+      "sm_min2",
+      "ndvi_last_observed",
+      "ndmi_last_observed",
+      "msi_last_observed",
+      "day_after_planting_dap"
+    ],
+    "n_rows": 43142,
+    "n_farmers": 203,
+    "anomaly_count": 1295,
+    "anomaly_rate": 0.03,
+    "by_district": [
+      {
+        "district": "Nanded",
+        "farmer_count": 4,
+        "observation_count": 872,
+        "anomaly_count": 86,
+        "anomaly_rate": 0.0986
+      },
+      {
+        "district": "Parbhani",
+        "farmer_count": 1,
+        "observation_count": 171,
+        "anomaly_count": 11,
+        "anomaly_rate": 0.0643
+      },
+      {
+        "district": "Beed",
+        "farmer_count": 6,
+        "observation_count": 1100,
+        "anomaly_count": 63,
+        "anomaly_rate": 0.0573
+      },
+      {
+        "district": "Chhatrapati Sambhajinagar",
+        "farmer_count": 7,
+        "observation_count": 1118,
+        "anomaly_count": 60,
+        "anomaly_rate": 0.0537
+      },
+      {
+        "district": "Dharashiv",
+        "farmer_count": 32,
+        "observation_count": 6930,
+        "anomaly_count": 353,
+        "anomaly_rate": 0.0509
+      },
+      {
+        "district": "Latur",
+        "farmer_count": 1,
+        "observation_count": 128,
+        "anomaly_count": 6,
+        "anomaly_rate": 0.0469
+      },
+      {
+        "district": "Satara",
+        "farmer_count": 13,
+        "observation_count": 2213,
+        "anomaly_count": 101,
+        "anomaly_rate": 0.0456
+      },
+      {
+        "district": "Hingoli",
+        "farmer_count": 9,
+        "observation_count": 2207,
+        "anomaly_count": 83,
+        "anomaly_rate": 0.0376
+      },
+      {
+        "district": "Kolhapur",
+        "farmer_count": 15,
+        "observation_count": 3582,
+        "anomaly_count": 122,
+        "anomaly_rate": 0.0341
+      },
+      {
+        "district": "Solapur",
+        "farmer_count": 5,
+        "observation_count": 1048,
+        "anomaly_count": 34,
+        "anomaly_rate": 0.0324
+      },
+      {
+        "district": "Sangli",
+        "farmer_count": 21,
+        "observation_count": 5344,
+        "anomaly_count": 168,
+        "anomaly_rate": 0.0314
+      },
+      {
+        "district": "Jalna",
+        "farmer_count": 7,
+        "observation_count": 1255,
+        "anomaly_count": 26,
+        "anomaly_rate": 0.0207
+      },
+      {
+        "district": "Ahilyanagar",
+        "farmer_count": 14,
+        "observation_count": 3153,
+        "anomaly_count": 53,
+        "anomaly_rate": 0.0168
+      },
+      {
+        "district": "Pune",
+        "farmer_count": 68,
+        "observation_count": 14021,
+        "anomaly_count": 129,
+        "anomaly_rate": 0.0092
+      }
+    ]
+  },
+  "scored_plots": 210,
+  "scored_farmers": 203,
+  "high_pest_risk_farmers": 2,
+  "high_stress_risk_farmers": 16
+}

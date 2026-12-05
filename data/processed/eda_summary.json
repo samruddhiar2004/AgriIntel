@@ -1,0 +1,1735 @@
+{
+  "counts": {
+    "farmers_total": 204,
+    "plots_total": 211,
+    "farm_plot_daily_rows": 45492,
+    "satellite_observed_rows": 5609,
+    "irrigation_event_rows": 8566,
+    "fertilizer_event_rows": 2273,
+    "valid_sugarcane_pest_alerts": 4556
+  },
+  "two_level_metrics": {
+    "t_max": {
+      "observation_level": {
+        "n": 42757,
+        "mean": 32.4427,
+        "std": 4.2098,
+        "min": 9.44,
+        "p25": 29.22,
+        "median": 31.92,
+        "p75": 35.81,
+        "p95": 39.3,
+        "max": 49.98
+      },
+      "farmer_level": {
+        "contributing_farmers": 203,
+        "n": 203,
+        "mean": 32.5582,
+        "std": 1.535,
+        "min": 27.7177,
+        "p25": 31.6007,
+        "median": 32.4932,
+        "p75": 33.6521,
+        "p95": 34.9389,
+        "max": 37.0489
+      }
+    },
+    "t_min": {
+      "observation_level": {
+        "n": 42757,
+        "mean": 19.372,
+        "std": 4.6027,
+        "min": 2.6,
+        "p25": 16.42,
+        "median": 20.98,
+        "p75": 22.58,
+        "p95": 24.83,
+        "max": 41.56
+      },
+      "farmer_level": {
+        "contributing_farmers": 203,
+        "n": 203,
+        "mean": 19.7696,
+        "std": 2.2018,
+        "min": 12.8379,
+        "p25": 18.1243,
+        "median": 19.6797,
+        "p75": 21.5071,
+        "p95": 22.9269,
+        "max": 24.1516
+      }
+    },
+    "h_max": {
+      "observation_level": {
+        "n": 42757,
+        "mean": 87.385,
+        "std": 11.8012,
+        "min": 22.12,
+        "p25": 81.77,
+        "median": 91.78,
+        "p75": 96.05,
+        "p95": 98.87,
+        "max": 100.0
+      },
+      "farmer_level": {
+        "contributing_farmers": 203,
+        "n": 203,
+        "mean": 86.9084,
+        "std": 6.1805,
+        "min": 54.4487,
+        "p25": 83.4445,
+        "median": 86.9108,
+        "p75": 91.4533,
+        "p95": 95.9191,
+        "max": 98.0179
+      }
+    },
+    "rainfall_mm": {
+      "observation_level": {
+        "n": 45492,
+        "mean": 2.116,
+        "std": 8.3293,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 12.6,
+        "max": 170.7
+      },
+      "farmer_level": {
+        "contributing_farmers": 204,
+        "n": 204,
+        "mean": 2.4139,
+        "std": 2.0251,
+        "min": 0.0,
+        "p25": 1.6481,
+        "median": 2.1754,
+        "p75": 2.8895,
+        "p95": 4.8204,
+        "max": 24.2
+      }
+    },
+    "vpd": {
+      "observation_level": {
+        "n": 42757,
+        "mean": 1.2279,
+        "std": 0.6928,
+        "min": 0.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "p95": 2.0,
+        "max": 6.0
+      },
+      "farmer_level": {
+        "contributing_farmers": 203,
+        "n": 203,
+        "mean": 1.2473,
+        "std": 0.2645,
+        "min": 0.5663,
+        "p25": 1.0358,
+        "median": 1.2516,
+        "p75": 1.4358,
+        "p95": 1.691,
+        "max": 1.8667
+      }
+    },
+    "et": {
+      "observation_level": {
+        "n": 42757,
+        "mean": 3.0218,
+        "std": 0.6593,
+        "min": 0.25,
+        "p25": 2.64,
+        "median": 3.12,
+        "p75": 3.49,
+        "p95": 3.92,
+        "max": 5.37
+      },
+      "farmer_level": {
+        "contributing_farmers": 203,
+        "n": 203,
+        "mean": 3.0057,
+        "std": 0.2255,
+        "min": 1.8841,
+        "p25": 2.9299,
+        "median": 3.0337,
+        "p75": 3.1242,
+        "p95": 3.245,
+        "max": 3.6684
+      }
+    },
+    "sm_min1": {
+      "observation_level": {
+        "n": 42694,
+        "mean": 55.2306,
+        "std": 19.0853,
+        "min": 0.0,
+        "p25": 42.8,
+        "median": 57.6,
+        "p75": 68.6,
+        "p95": 84.6,
+        "max": 100.0
+      },
+      "farmer_level": {
+        "contributing_farmers": 194,
+        "n": 194,
+        "mean": 54.5755,
+        "std": 12.6452,
+        "min": 0.0,
+        "p25": 46.0192,
+        "median": 54.9583,
+        "p75": 63.2908,
+        "p95": 73.6931,
+        "max": 82.4631
+      }
+    },
+    "sm_min2": {
+      "observation_level": {
+        "n": 39678,
+        "mean": 61.8145,
+        "std": 20.0182,
+        "min": 0.0,
+        "p25": 48.925,
+        "median": 65.8,
+        "p75": 76.8,
+        "p95": 87.7,
+        "max": 100.0
+      },
+      "farmer_level": {
+        "contributing_farmers": 193,
+        "n": 193,
+        "mean": 60.4253,
+        "std": 15.707,
+        "min": 0.0,
+        "p25": 52.1,
+        "median": 62.5202,
+        "p75": 72.5404,
+        "p95": 82.4388,
+        "max": 94.7145
+      }
+    },
+    "ndvi": {
+      "observation_level": {
+        "n": 5609,
+        "mean": 0.4982,
+        "std": 0.1663,
+        "min": 0.1032,
+        "p25": 0.3672,
+        "median": 0.5122,
+        "p75": 0.6272,
+        "p95": 0.7553,
+        "max": 0.9342
+      },
+      "farmer_level": {
+        "contributing_farmers": 181,
+        "n": 181,
+        "mean": 0.4961,
+        "std": 0.1233,
+        "min": 0.1711,
+        "p25": 0.4047,
+        "median": 0.4885,
+        "p75": 0.6018,
+        "p95": 0.6778,
+        "max": 0.7615
+      }
+    },
+    "ndmi": {
+      "observation_level": {
+        "n": 5609,
+        "mean": 0.1846,
+        "std": 0.13,
+        "min": -0.1797,
+        "p25": 0.0859,
+        "median": 0.1935,
+        "p75": 0.2883,
+        "p95": 0.381,
+        "max": 0.5098
+      },
+      "farmer_level": {
+        "contributing_farmers": 181,
+        "n": 181,
+        "mean": 0.1846,
+        "std": 0.0999,
+        "min": -0.1033,
+        "p25": 0.1179,
+        "median": 0.182,
+        "p75": 0.2593,
+        "p95": 0.3369,
+        "max": 0.4048
+      }
+    },
+    "ndre": {
+      "observation_level": {
+        "n": 5609,
+        "mean": 0.3426,
+        "std": 0.138,
+        "min": 0.0057,
+        "p25": 0.2297,
+        "median": 0.3448,
+        "p75": 0.4495,
+        "p95": 0.562,
+        "max": 0.7262
+      },
+      "farmer_level": {
+        "contributing_farmers": 181,
+        "n": 181,
+        "mean": 0.34,
+        "std": 0.1056,
+        "min": 0.0809,
+        "p25": 0.2654,
+        "median": 0.3305,
+        "p75": 0.4297,
+        "p95": 0.5064,
+        "max": 0.5784
+      }
+    },
+    "msi": {
+      "observation_level": {
+        "n": 5609,
+        "mean": 1.3137,
+        "std": 0.3467,
+        "min": 0.3217,
+        "p25": 1.0941,
+        "median": 1.1854,
+        "p75": 1.4189,
+        "p95": 2.02,
+        "max": 4.1724
+      },
+      "farmer_level": {
+        "contributing_farmers": 181,
+        "n": 181,
+        "mean": 1.3258,
+        "std": 0.2612,
+        "min": 1.0109,
+        "p25": 1.1364,
+        "median": 1.2518,
+        "p75": 1.4525,
+        "p95": 1.8145,
+        "max": 2.8183
+      }
+    },
+    "irrigation_liters_per_acre_winsorized": {
+      "observation_level": {
+        "n": 8566,
+        "mean": 487741.4651,
+        "std": 356927.8474,
+        "min": 4055.2,
+        "p25": 196130.6,
+        "median": 418396.5,
+        "p75": 690774.3,
+        "p95": 1233332.85,
+        "max": 1500000.0
+      },
+      "farmer_level": {
+        "contributing_farmers": 173,
+        "n": 173,
+        "mean": 436115.7323,
+        "std": 288132.2445,
+        "min": 4653.48,
+        "p25": 223865.6187,
+        "median": 379598.225,
+        "p75": 583393.6025,
+        "p95": 880770.2562,
+        "max": 1500000.0
+      }
+    },
+    "n_applied_kg": {
+      "observation_level": {
+        "n": 2273,
+        "mean": 8.5998,
+        "std": 11.1547,
+        "min": 0.0,
+        "p25": 0.91,
+        "median": 2.1,
+        "p75": 14.49,
+        "p95": 30.458,
+        "max": 103.26
+      },
+      "farmer_level": {
+        "contributing_farmers": 132,
+        "n": 132,
+        "mean": 8.4032,
+        "std": 4.0921,
+        "min": 1.3188,
+        "p25": 5.3057,
+        "median": 8.5923,
+        "p75": 10.9091,
+        "p95": 13.6197,
+        "max": 30.9937
+      }
+    },
+    "soil_ph": {
+      "observation_level": {
+        "n": 35346,
+        "mean": 8.0657,
+        "std": 0.4454,
+        "min": 5.69,
+        "p25": 7.89,
+        "median": 8.09,
+        "p75": 8.31,
+        "p95": 8.67,
+        "max": 8.97
+      },
+      "farmer_level": {
+        "contributing_farmers": 151,
+        "n": 151,
+        "mean": 8.0401,
+        "std": 0.4498,
+        "min": 5.69,
+        "p25": 7.88,
+        "median": 8.05,
+        "p75": 8.295,
+        "p95": 8.66,
+        "max": 8.97
+      }
+    },
+    "available_nitrogen_kg_ha": {
+      "observation_level": {
+        "n": 35346,
+        "mean": 145.9427,
+        "std": 41.0931,
+        "min": 50.18,
+        "p25": 113.0,
+        "median": 138.0,
+        "p75": 167.0,
+        "p95": 244.6,
+        "max": 282.2
+      },
+      "farmer_level": {
+        "contributing_farmers": 151,
+        "n": 151,
+        "mean": 146.1059,
+        "std": 39.3423,
+        "min": 50.18,
+        "p25": 121.0,
+        "median": 138.0,
+        "p75": 168.0,
+        "p95": 201.95,
+        "max": 282.2
+      }
+    },
+    "available_potassium_kg_ha": {
+      "observation_level": {
+        "n": 35346,
+        "mean": 525.8523,
+        "std": 106.5609,
+        "min": 232.0,
+        "p25": 452.0,
+        "median": 529.0,
+        "p75": 607.6,
+        "p95": 677.0,
+        "max": 700.0
+      },
+      "farmer_level": {
+        "contributing_farmers": 151,
+        "n": 151,
+        "mean": 517.3927,
+        "std": 112.195,
+        "min": 232.0,
+        "p25": 449.5,
+        "median": 526.0,
+        "p75": 604.45,
+        "p95": 676.75,
+        "max": 700.0
+      }
+    }
+  },
+  "spatial_by_district": [
+    {
+      "district": "Pune",
+      "farmer_count": 69,
+      "plot_count": 73,
+      "observation_count": 15528,
+      "soil_lab_farmers": 36,
+      "farmers_with_sugarcane_pest_alert": 40,
+      "valid_sugarcane_pest_alerts": 787,
+      "irrigation_events": 3184,
+      "fertilizer_events": 616,
+      "satellite_obs_count": 1493,
+      "farmer_mean_ndvi": 0.5288,
+      "farmer_mean_tmax": 32.4068,
+      "farmer_mean_rainfall_mm": 2.3004
+    },
+    {
+      "district": "Dharashiv",
+      "farmer_count": 32,
+      "plot_count": 32,
+      "observation_count": 6964,
+      "soil_lab_farmers": 28,
+      "farmers_with_sugarcane_pest_alert": 30,
+      "valid_sugarcane_pest_alerts": 677,
+      "irrigation_events": 2114,
+      "fertilizer_events": 417,
+      "satellite_obs_count": 966,
+      "farmer_mean_ndvi": 0.4487,
+      "farmer_mean_tmax": 32.7219,
+      "farmer_mean_rainfall_mm": 2.1652
+    },
+    {
+      "district": "Sangli",
+      "farmer_count": 21,
+      "plot_count": 23,
+      "observation_count": 5394,
+      "soil_lab_farmers": 21,
+      "farmers_with_sugarcane_pest_alert": 18,
+      "valid_sugarcane_pest_alerts": 843,
+      "irrigation_events": 664,
+      "fertilizer_events": 385,
+      "satellite_obs_count": 782,
+      "farmer_mean_ndvi": 0.6149,
+      "farmer_mean_tmax": 31.4885,
+      "farmer_mean_rainfall_mm": 2.1399
+    },
+    {
+      "district": "Kolhapur",
+      "farmer_count": 15,
+      "plot_count": 15,
+      "observation_count": 4014,
+      "soil_lab_farmers": 10,
+      "farmers_with_sugarcane_pest_alert": 14,
+      "valid_sugarcane_pest_alerts": 662,
+      "irrigation_events": 486,
+      "fertilizer_events": 161,
+      "satellite_obs_count": 500,
+      "farmer_mean_ndvi": 0.4817,
+      "farmer_mean_tmax": 31.2485,
+      "farmer_mean_rainfall_mm": 3.0627
+    },
+    {
+      "district": "Ahilyanagar",
+      "farmer_count": 14,
+      "plot_count": 14,
+      "observation_count": 3153,
+      "soil_lab_farmers": 13,
+      "farmers_with_sugarcane_pest_alert": 12,
+      "valid_sugarcane_pest_alerts": 226,
+      "irrigation_events": 431,
+      "fertilizer_events": 118,
+      "satellite_obs_count": 457,
+      "farmer_mean_ndvi": 0.4472,
+      "farmer_mean_tmax": 32.8638,
+      "farmer_mean_rainfall_mm": 2.6074
+    },
+    {
+      "district": "Hingoli",
+      "farmer_count": 9,
+      "plot_count": 9,
+      "observation_count": 2382,
+      "soil_lab_farmers": 9,
+      "farmers_with_sugarcane_pest_alert": 9,
+      "valid_sugarcane_pest_alerts": 427,
+      "irrigation_events": 433,
+      "fertilizer_events": 176,
+      "satellite_obs_count": 388,
+      "farmer_mean_ndvi": 0.4158,
+      "farmer_mean_tmax": 32.9374,
+      "farmer_mean_rainfall_mm": 2.2368
+    },
+    {
+      "district": "Satara",
+      "farmer_count": 13,
+      "plot_count": 14,
+      "observation_count": 2337,
+      "soil_lab_farmers": 9,
+      "farmers_with_sugarcane_pest_alert": 10,
+      "valid_sugarcane_pest_alerts": 263,
+      "irrigation_events": 238,
+      "fertilizer_events": 98,
+      "satellite_obs_count": 231,
+      "farmer_mean_ndvi": 0.5715,
+      "farmer_mean_tmax": 32.1909,
+      "farmer_mean_rainfall_mm": 3.6006
+    },
+    {
+      "district": "Jalna",
+      "farmer_count": 7,
+      "plot_count": 7,
+      "observation_count": 1278,
+      "soil_lab_farmers": 6,
+      "farmers_with_sugarcane_pest_alert": 6,
+      "valid_sugarcane_pest_alerts": 184,
+      "irrigation_events": 270,
+      "fertilizer_events": 77,
+      "satellite_obs_count": 188,
+      "farmer_mean_ndvi": 0.4686,
+      "farmer_mean_tmax": 33.9906,
+      "farmer_mean_rainfall_mm": 2.0452
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "farmer_count": 7,
+      "plot_count": 7,
+      "observation_count": 1119,
+      "soil_lab_farmers": 6,
+      "farmers_with_sugarcane_pest_alert": 4,
+      "valid_sugarcane_pest_alerts": 58,
+      "irrigation_events": 406,
+      "fertilizer_events": 57,
+      "satellite_obs_count": 137,
+      "farmer_mean_ndvi": 0.4914,
+      "farmer_mean_tmax": 33.3976,
+      "farmer_mean_rainfall_mm": 2.7475
+    },
+    {
+      "district": "Beed",
+      "farmer_count": 6,
+      "plot_count": 6,
+      "observation_count": 1100,
+      "soil_lab_farmers": 5,
+      "farmers_with_sugarcane_pest_alert": 6,
+      "valid_sugarcane_pest_alerts": 155,
+      "irrigation_events": 162,
+      "fertilizer_events": 60,
+      "satellite_obs_count": 161,
+      "farmer_mean_ndvi": 0.4116,
+      "farmer_mean_tmax": 34.33,
+      "farmer_mean_rainfall_mm": 2.2759
+    },
+    {
+      "district": "Solapur",
+      "farmer_count": 5,
+      "plot_count": 5,
+      "observation_count": 1052,
+      "soil_lab_farmers": 5,
+      "farmers_with_sugarcane_pest_alert": 5,
+      "valid_sugarcane_pest_alerts": 140,
+      "irrigation_events": 115,
+      "fertilizer_events": 55,
+      "satellite_obs_count": 154,
+      "farmer_mean_ndvi": 0.4205,
+      "farmer_mean_tmax": 33.675,
+      "farmer_mean_rainfall_mm": 0.9248
+    },
+    {
+      "district": "Nanded",
+      "farmer_count": 4,
+      "plot_count": 4,
+      "observation_count": 872,
+      "soil_lab_farmers": 3,
+      "farmers_with_sugarcane_pest_alert": 3,
+      "valid_sugarcane_pest_alerts": 117,
+      "irrigation_events": 57,
+      "fertilizer_events": 53,
+      "satellite_obs_count": 118,
+      "farmer_mean_ndvi": 0.3352,
+      "farmer_mean_tmax": 34.7774,
+      "farmer_mean_rainfall_mm": 2.7881
+    },
+    {
+      "district": "Parbhani",
+      "farmer_count": 1,
+      "plot_count": 1,
+      "observation_count": 171,
+      "soil_lab_farmers": 0,
+      "farmers_with_sugarcane_pest_alert": 1,
+      "valid_sugarcane_pest_alerts": 17,
+      "irrigation_events": 0,
+      "fertilizer_events": 0,
+      "satellite_obs_count": 24,
+      "farmer_mean_ndvi": 0.3686,
+      "farmer_mean_tmax": 35.3537,
+      "farmer_mean_rainfall_mm": 3.2053
+    },
+    {
+      "district": "Latur",
+      "farmer_count": 1,
+      "plot_count": 1,
+      "observation_count": 128,
+      "soil_lab_farmers": 0,
+      "farmers_with_sugarcane_pest_alert": 0,
+      "valid_sugarcane_pest_alerts": 0,
+      "irrigation_events": 6,
+      "fertilizer_events": 0,
+      "satellite_obs_count": 10,
+      "farmer_mean_ndvi": 0.3736,
+      "farmer_mean_tmax": 33.3402,
+      "farmer_mean_rainfall_mm": 3.9117
+    }
+  ],
+  "spatial_by_taluka": [
+    {
+      "taluka": "Baramati",
+      "farmer_count": 37,
+      "plot_count": 39,
+      "observation_count": 8011,
+      "soil_lab_farmers": 19,
+      "farmers_with_sugarcane_pest_alert": 23,
+      "valid_sugarcane_pest_alerts": 362,
+      "irrigation_events": 2114,
+      "fertilizer_events": 253,
+      "satellite_obs_count": 638,
+      "farmer_mean_ndvi": 0.5251,
+      "farmer_mean_tmax": 32.6166,
+      "farmer_mean_rainfall_mm": 2.0515
+    },
+    {
+      "taluka": "Pune",
+      "farmer_count": 32,
+      "plot_count": 34,
+      "observation_count": 7517,
+      "soil_lab_farmers": 17,
+      "farmers_with_sugarcane_pest_alert": 17,
+      "valid_sugarcane_pest_alerts": 425,
+      "irrigation_events": 1070,
+      "fertilizer_events": 363,
+      "satellite_obs_count": 855,
+      "farmer_mean_ndvi": 0.5331,
+      "farmer_mean_tmax": 32.1641,
+      "farmer_mean_rainfall_mm": 2.5882
+    },
+    {
+      "taluka": "Dharashiv",
+      "farmer_count": 32,
+      "plot_count": 32,
+      "observation_count": 6964,
+      "soil_lab_farmers": 28,
+      "farmers_with_sugarcane_pest_alert": 30,
+      "valid_sugarcane_pest_alerts": 677,
+      "irrigation_events": 2114,
+      "fertilizer_events": 417,
+      "satellite_obs_count": 966,
+      "farmer_mean_ndvi": 0.4487,
+      "farmer_mean_tmax": 32.7219,
+      "farmer_mean_rainfall_mm": 2.1652
+    },
+    {
+      "taluka": "Sangli",
+      "farmer_count": 15,
+      "plot_count": 17,
+      "observation_count": 4079,
+      "soil_lab_farmers": 15,
+      "farmers_with_sugarcane_pest_alert": 15,
+      "valid_sugarcane_pest_alerts": 782,
+      "irrigation_events": 596,
+      "fertilizer_events": 294,
+      "satellite_obs_count": 608,
+      "farmer_mean_ndvi": 0.6201,
+      "farmer_mean_tmax": 31.6489,
+      "farmer_mean_rainfall_mm": 2.0418
+    },
+    {
+      "taluka": "Kolhapur",
+      "farmer_count": 14,
+      "plot_count": 14,
+      "observation_count": 3872,
+      "soil_lab_farmers": 10,
+      "farmers_with_sugarcane_pest_alert": 13,
+      "valid_sugarcane_pest_alerts": 645,
+      "irrigation_events": 402,
+      "fertilizer_events": 161,
+      "satellite_obs_count": 482,
+      "farmer_mean_ndvi": 0.4913,
+      "farmer_mean_tmax": 31.076,
+      "farmer_mean_rainfall_mm": 3.0079
+    },
+    {
+      "taluka": "Ahilyanagar",
+      "farmer_count": 12,
+      "plot_count": 12,
+      "observation_count": 2714,
+      "soil_lab_farmers": 11,
+      "farmers_with_sugarcane_pest_alert": 10,
+      "valid_sugarcane_pest_alerts": 150,
+      "irrigation_events": 353,
+      "fertilizer_events": 92,
+      "satellite_obs_count": 397,
+      "farmer_mean_ndvi": 0.4424,
+      "farmer_mean_tmax": 32.745,
+      "farmer_mean_rainfall_mm": 2.7006
+    },
+    {
+      "taluka": "Hingoli",
+      "farmer_count": 9,
+      "plot_count": 9,
+      "observation_count": 2382,
+      "soil_lab_farmers": 9,
+      "farmers_with_sugarcane_pest_alert": 9,
+      "valid_sugarcane_pest_alerts": 427,
+      "irrigation_events": 433,
+      "fertilizer_events": 176,
+      "satellite_obs_count": 388,
+      "farmer_mean_ndvi": 0.4158,
+      "farmer_mean_tmax": 32.9374,
+      "farmer_mean_rainfall_mm": 2.2368
+    },
+    {
+      "taluka": "Satara",
+      "farmer_count": 13,
+      "plot_count": 14,
+      "observation_count": 2337,
+      "soil_lab_farmers": 9,
+      "farmers_with_sugarcane_pest_alert": 10,
+      "valid_sugarcane_pest_alerts": 263,
+      "irrigation_events": 238,
+      "fertilizer_events": 98,
+      "satellite_obs_count": 231,
+      "farmer_mean_ndvi": 0.5715,
+      "farmer_mean_tmax": 32.1909,
+      "farmer_mean_rainfall_mm": 3.6006
+    },
+    {
+      "taluka": "Kadegaon",
+      "farmer_count": 6,
+      "plot_count": 6,
+      "observation_count": 1315,
+      "soil_lab_farmers": 6,
+      "farmers_with_sugarcane_pest_alert": 3,
+      "valid_sugarcane_pest_alerts": 61,
+      "irrigation_events": 68,
+      "fertilizer_events": 91,
+      "satellite_obs_count": 174,
+      "farmer_mean_ndvi": 0.6019,
+      "farmer_mean_tmax": 31.0876,
+      "farmer_mean_rainfall_mm": 2.3849
+    },
+    {
+      "taluka": "Ambad",
+      "farmer_count": 7,
+      "plot_count": 7,
+      "observation_count": 1278,
+      "soil_lab_farmers": 6,
+      "farmers_with_sugarcane_pest_alert": 6,
+      "valid_sugarcane_pest_alerts": 184,
+      "irrigation_events": 270,
+      "fertilizer_events": 77,
+      "satellite_obs_count": 188,
+      "farmer_mean_ndvi": 0.4686,
+      "farmer_mean_tmax": 33.9906,
+      "farmer_mean_rainfall_mm": 2.0452
+    },
+    {
+      "taluka": "Kannad",
+      "farmer_count": 7,
+      "plot_count": 7,
+      "observation_count": 1119,
+      "soil_lab_farmers": 6,
+      "farmers_with_sugarcane_pest_alert": 4,
+      "valid_sugarcane_pest_alerts": 58,
+      "irrigation_events": 406,
+      "fertilizer_events": 57,
+      "satellite_obs_count": 137,
+      "farmer_mean_ndvi": 0.4914,
+      "farmer_mean_tmax": 33.3976,
+      "farmer_mean_rainfall_mm": 2.7475
+    },
+    {
+      "taluka": "Nanded",
+      "farmer_count": 4,
+      "plot_count": 4,
+      "observation_count": 872,
+      "soil_lab_farmers": 3,
+      "farmers_with_sugarcane_pest_alert": 3,
+      "valid_sugarcane_pest_alerts": 117,
+      "irrigation_events": 57,
+      "fertilizer_events": 53,
+      "satellite_obs_count": 118,
+      "farmer_mean_ndvi": 0.3352,
+      "farmer_mean_tmax": 34.7774,
+      "farmer_mean_rainfall_mm": 2.7881
+    },
+    {
+      "taluka": "Madha",
+      "farmer_count": 4,
+      "plot_count": 4,
+      "observation_count": 837,
+      "soil_lab_farmers": 4,
+      "farmers_with_sugarcane_pest_alert": 4,
+      "valid_sugarcane_pest_alerts": 92,
+      "irrigation_events": 108,
+      "fertilizer_events": 55,
+      "satellite_obs_count": 120,
+      "farmer_mean_ndvi": 0.4043,
+      "farmer_mean_tmax": 33.545,
+      "farmer_mean_rainfall_mm": 0.8121
+    },
+    {
+      "taluka": "Beed",
+      "farmer_count": 4,
+      "plot_count": 4,
+      "observation_count": 733,
+      "soil_lab_farmers": 4,
+      "farmers_with_sugarcane_pest_alert": 4,
+      "valid_sugarcane_pest_alerts": 92,
+      "irrigation_events": 117,
+      "fertilizer_events": 44,
+      "satellite_obs_count": 110,
+      "farmer_mean_ndvi": 0.3776,
+      "farmer_mean_tmax": 34.2418,
+      "farmer_mean_rainfall_mm": 2.2219
+    },
+    {
+      "taluka": "Jamkhed",
+      "farmer_count": 2,
+      "plot_count": 2,
+      "observation_count": 439,
+      "soil_lab_farmers": 2,
+      "farmers_with_sugarcane_pest_alert": 2,
+      "valid_sugarcane_pest_alerts": 76,
+      "irrigation_events": 78,
+      "fertilizer_events": 26,
+      "satellite_obs_count": 60,
+      "farmer_mean_ndvi": 0.4734,
+      "farmer_mean_tmax": 33.5767,
+      "farmer_mean_rainfall_mm": 2.0481
+    },
+    {
+      "taluka": "Majalgaon",
+      "farmer_count": 2,
+      "plot_count": 2,
+      "observation_count": 367,
+      "soil_lab_farmers": 1,
+      "farmers_with_sugarcane_pest_alert": 2,
+      "valid_sugarcane_pest_alerts": 63,
+      "irrigation_events": 45,
+      "fertilizer_events": 16,
+      "satellite_obs_count": 51,
+      "farmer_mean_ndvi": 0.4795,
+      "farmer_mean_tmax": 34.5064,
+      "farmer_mean_rainfall_mm": 2.384
+    },
+    {
+      "taluka": "Solapur",
+      "farmer_count": 1,
+      "plot_count": 1,
+      "observation_count": 215,
+      "soil_lab_farmers": 1,
+      "farmers_with_sugarcane_pest_alert": 1,
+      "valid_sugarcane_pest_alerts": 48,
+      "irrigation_events": 7,
+      "fertilizer_events": 0,
+      "satellite_obs_count": 34,
+      "farmer_mean_ndvi": 0.4853,
+      "farmer_mean_tmax": 34.1952,
+      "farmer_mean_rainfall_mm": 1.3758
+    },
+    {
+      "taluka": "Parbhani",
+      "farmer_count": 1,
+      "plot_count": 1,
+      "observation_count": 171,
+      "soil_lab_farmers": 0,
+      "farmers_with_sugarcane_pest_alert": 1,
+      "valid_sugarcane_pest_alerts": 17,
+      "irrigation_events": 0,
+      "fertilizer_events": 0,
+      "satellite_obs_count": 24,
+      "farmer_mean_ndvi": 0.3686,
+      "farmer_mean_tmax": 35.3537,
+      "farmer_mean_rainfall_mm": 3.2053
+    },
+    {
+      "taluka": "Shirol",
+      "farmer_count": 1,
+      "plot_count": 1,
+      "observation_count": 142,
+      "soil_lab_farmers": 0,
+      "farmers_with_sugarcane_pest_alert": 1,
+      "valid_sugarcane_pest_alerts": 17,
+      "irrigation_events": 84,
+      "fertilizer_events": 0,
+      "satellite_obs_count": 18,
+      "farmer_mean_ndvi": 0.3563,
+      "farmer_mean_tmax": 33.6625,
+      "farmer_mean_rainfall_mm": 3.8303
+    },
+    {
+      "taluka": "Latur",
+      "farmer_count": 1,
+      "plot_count": 1,
+      "observation_count": 128,
+      "soil_lab_farmers": 0,
+      "farmers_with_sugarcane_pest_alert": 0,
+      "valid_sugarcane_pest_alerts": 0,
+      "irrigation_events": 6,
+      "fertilizer_events": 0,
+      "satellite_obs_count": 10,
+      "farmer_mean_ndvi": 0.3736,
+      "farmer_mean_tmax": 33.3402,
+      "farmer_mean_rainfall_mm": 3.9117
+    }
+  ],
+  "by_growth_stage": [
+    {
+      "stage": "Pre-Planting (DAP < 0)",
+      "farmer_count": 40,
+      "plot_count": 40,
+      "observation_count": 2350,
+      "satellite_obs_count": 93,
+      "farmer_mean_ndvi": 0.3896,
+      "obs_mean_ndvi": 0.4358,
+      "farmer_mean_evi": 0.2195,
+      "farmer_mean_ndmi": 0.0723,
+      "farmer_mean_msi": 1.5266,
+      "valid_sugarcane_pest_alerts": 48,
+      "pest_alert_rate_per_1k_obs": 20.43,
+      "irrigation_events": 424,
+      "fertilizer_events": 0
+    },
+    {
+      "stage": "Germination",
+      "farmer_count": 71,
+      "plot_count": 73,
+      "observation_count": 1934,
+      "satellite_obs_count": 249,
+      "farmer_mean_ndvi": 0.3176,
+      "obs_mean_ndvi": 0.3109,
+      "farmer_mean_evi": 0.1654,
+      "farmer_mean_ndmi": 0.0442,
+      "farmer_mean_msi": 1.6875,
+      "valid_sugarcane_pest_alerts": 213,
+      "pest_alert_rate_per_1k_obs": 110.13,
+      "irrigation_events": 451,
+      "fertilizer_events": 170
+    },
+    {
+      "stage": "Tillering",
+      "farmer_count": 151,
+      "plot_count": 155,
+      "observation_count": 7839,
+      "satellite_obs_count": 1265,
+      "farmer_mean_ndvi": 0.3946,
+      "obs_mean_ndvi": 0.3897,
+      "farmer_mean_evi": 0.2243,
+      "farmer_mean_ndmi": 0.0939,
+      "farmer_mean_msi": 1.4969,
+      "valid_sugarcane_pest_alerts": 757,
+      "pest_alert_rate_per_1k_obs": 96.57,
+      "irrigation_events": 1195,
+      "fertilizer_events": 380
+    },
+    {
+      "stage": "Grand Growth",
+      "farmer_count": 198,
+      "plot_count": 204,
+      "observation_count": 25961,
+      "satellite_obs_count": 3246,
+      "farmer_mean_ndvi": 0.5249,
+      "obs_mean_ndvi": 0.5286,
+      "farmer_mean_evi": 0.354,
+      "farmer_mean_ndmi": 0.2092,
+      "farmer_mean_msi": 1.2652,
+      "valid_sugarcane_pest_alerts": 2659,
+      "pest_alert_rate_per_1k_obs": 102.42,
+      "irrigation_events": 5826,
+      "fertilizer_events": 1103
+    },
+    {
+      "stage": "Ripening & Maturity",
+      "farmer_count": 86,
+      "plot_count": 87,
+      "observation_count": 7408,
+      "satellite_obs_count": 756,
+      "farmer_mean_ndvi": 0.6109,
+      "obs_mean_ndvi": 0.6189,
+      "farmer_mean_evi": 0.4381,
+      "farmer_mean_ndmi": 0.2896,
+      "farmer_mean_msi": 1.1717,
+      "valid_sugarcane_pest_alerts": 879,
+      "pest_alert_rate_per_1k_obs": 118.66,
+      "irrigation_events": 670,
+      "fertilizer_events": 620
+    }
+  ],
+  "monthly_timeline": [
+    {
+      "month": "2025-04",
+      "active_farmers": 2,
+      "active_plots": 2,
+      "observation_count": 12,
+      "satellite_obs_count": 0,
+      "obs_mean_ndvi": null,
+      "obs_mean_tmax": 36.14,
+      "obs_mean_vpd": 2.0,
+      "mean_rainfall_mm": 0.0,
+      "irrigation_events": 0,
+      "fertilizer_events": 0,
+      "valid_sugarcane_pest_alerts": 0
+    },
+    {
+      "month": "2025-05",
+      "active_farmers": 2,
+      "active_plots": 2,
+      "observation_count": 62,
+      "satellite_obs_count": 0,
+      "obs_mean_ndvi": null,
+      "obs_mean_tmax": 33.12,
+      "obs_mean_vpd": 1.13,
+      "mean_rainfall_mm": 13.6,
+      "irrigation_events": 0,
+      "fertilizer_events": 0,
+      "valid_sugarcane_pest_alerts": 0
+    },
+    {
+      "month": "2025-06",
+      "active_farmers": 2,
+      "active_plots": 2,
+      "observation_count": 60,
+      "satellite_obs_count": 0,
+      "obs_mean_ndvi": null,
+      "obs_mean_tmax": 31.2,
+      "obs_mean_vpd": 0.9,
+      "mean_rainfall_mm": 3.3,
+      "irrigation_events": 0,
+      "fertilizer_events": 0,
+      "valid_sugarcane_pest_alerts": 0
+    },
+    {
+      "month": "2025-07",
+      "active_farmers": 2,
+      "active_plots": 2,
+      "observation_count": 62,
+      "satellite_obs_count": 0,
+      "obs_mean_ndvi": null,
+      "obs_mean_tmax": 31.28,
+      "obs_mean_vpd": 0.9,
+      "mean_rainfall_mm": 0.56,
+      "irrigation_events": 0,
+      "fertilizer_events": 0,
+      "valid_sugarcane_pest_alerts": 0
+    },
+    {
+      "month": "2025-08",
+      "active_farmers": 14,
+      "active_plots": 14,
+      "observation_count": 141,
+      "satellite_obs_count": 0,
+      "obs_mean_ndvi": null,
+      "obs_mean_tmax": 29.39,
+      "obs_mean_vpd": 0.72,
+      "mean_rainfall_mm": 2.84,
+      "irrigation_events": 7,
+      "fertilizer_events": 4,
+      "valid_sugarcane_pest_alerts": 0
+    },
+    {
+      "month": "2025-09",
+      "active_farmers": 23,
+      "active_plots": 24,
+      "observation_count": 573,
+      "satellite_obs_count": 4,
+      "obs_mean_ndvi": 0.5884,
+      "obs_mean_tmax": 28.37,
+      "obs_mean_vpd": 0.66,
+      "mean_rainfall_mm": 4.11,
+      "irrigation_events": 1,
+      "fertilizer_events": 37,
+      "valid_sugarcane_pest_alerts": 4
+    },
+    {
+      "month": "2025-10",
+      "active_farmers": 47,
+      "active_plots": 48,
+      "observation_count": 1121,
+      "satellite_obs_count": 27,
+      "obs_mean_ndvi": 0.4904,
+      "obs_mean_tmax": 30.36,
+      "obs_mean_vpd": 0.9,
+      "mean_rainfall_mm": 2.88,
+      "irrigation_events": 36,
+      "fertilizer_events": 48,
+      "valid_sugarcane_pest_alerts": 8
+    },
+    {
+      "month": "2025-11",
+      "active_farmers": 62,
+      "active_plots": 63,
+      "observation_count": 1476,
+      "satellite_obs_count": 127,
+      "obs_mean_ndvi": 0.5191,
+      "obs_mean_tmax": 29.44,
+      "obs_mean_vpd": 0.99,
+      "mean_rainfall_mm": 0.53,
+      "irrigation_events": 174,
+      "fertilizer_events": 74,
+      "valid_sugarcane_pest_alerts": 10
+    },
+    {
+      "month": "2025-12",
+      "active_farmers": 88,
+      "active_plots": 89,
+      "observation_count": 2349,
+      "satellite_obs_count": 317,
+      "obs_mean_ndvi": 0.4724,
+      "obs_mean_tmax": 27.72,
+      "obs_mean_vpd": 0.97,
+      "mean_rainfall_mm": 0.34,
+      "irrigation_events": 380,
+      "fertilizer_events": 127,
+      "valid_sugarcane_pest_alerts": 8
+    },
+    {
+      "month": "2026-01",
+      "active_farmers": 115,
+      "active_plots": 116,
+      "observation_count": 3096,
+      "satellite_obs_count": 456,
+      "obs_mean_ndvi": 0.4392,
+      "obs_mean_tmax": 28.55,
+      "obs_mean_vpd": 1.0,
+      "mean_rainfall_mm": 0.25,
+      "irrigation_events": 592,
+      "fertilizer_events": 192,
+      "valid_sugarcane_pest_alerts": 338
+    },
+    {
+      "month": "2026-02",
+      "active_farmers": 148,
+      "active_plots": 150,
+      "observation_count": 3658,
+      "satellite_obs_count": 587,
+      "obs_mean_ndvi": 0.4391,
+      "obs_mean_tmax": 30.51,
+      "obs_mean_vpd": 1.03,
+      "mean_rainfall_mm": 0.22,
+      "irrigation_events": 741,
+      "fertilizer_events": 204,
+      "valid_sugarcane_pest_alerts": 491
+    },
+    {
+      "month": "2026-03",
+      "active_farmers": 168,
+      "active_plots": 171,
+      "observation_count": 4829,
+      "satellite_obs_count": 978,
+      "obs_mean_ndvi": 0.4383,
+      "obs_mean_tmax": 34.8,
+      "obs_mean_vpd": 1.58,
+      "mean_rainfall_mm": 0.49,
+      "irrigation_events": 835,
+      "fertilizer_events": 252,
+      "valid_sugarcane_pest_alerts": 529
+    },
+    {
+      "month": "2026-04",
+      "active_farmers": 182,
+      "active_plots": 185,
+      "observation_count": 5127,
+      "satellite_obs_count": 1139,
+      "obs_mean_ndvi": 0.5057,
+      "obs_mean_tmax": 36.73,
+      "obs_mean_vpd": 1.87,
+      "mean_rainfall_mm": 1.05,
+      "irrigation_events": 1254,
+      "fertilizer_events": 250,
+      "valid_sugarcane_pest_alerts": 603
+    },
+    {
+      "month": "2026-05",
+      "active_farmers": 191,
+      "active_plots": 197,
+      "observation_count": 5731,
+      "satellite_obs_count": 923,
+      "obs_mean_ndvi": 0.5225,
+      "obs_mean_tmax": 37.2,
+      "obs_mean_vpd": 1.94,
+      "mean_rainfall_mm": 0.82,
+      "irrigation_events": 1793,
+      "fertilizer_events": 293,
+      "valid_sugarcane_pest_alerts": 620
+    },
+    {
+      "month": "2026-06",
+      "active_farmers": 196,
+      "active_plots": 203,
+      "observation_count": 5917,
+      "satellite_obs_count": 821,
+      "obs_mean_ndvi": 0.5713,
+      "obs_mean_tmax": 34.09,
+      "obs_mean_vpd": 1.26,
+      "mean_rainfall_mm": 4.01,
+      "irrigation_events": 1464,
+      "fertilizer_events": 291,
+      "valid_sugarcane_pest_alerts": 672
+    },
+    {
+      "month": "2026-07",
+      "active_farmers": 196,
+      "active_plots": 201,
+      "observation_count": 6133,
+      "satellite_obs_count": 196,
+      "obs_mean_ndvi": 0.6646,
+      "obs_mean_tmax": 29.58,
+      "obs_mean_vpd": 0.65,
+      "mean_rainfall_mm": 6.83,
+      "irrigation_events": 715,
+      "fertilizer_events": 279,
+      "valid_sugarcane_pest_alerts": 654
+    },
+    {
+      "month": "2026-08",
+      "active_farmers": 194,
+      "active_plots": 199,
+      "observation_count": 5145,
+      "satellite_obs_count": 34,
+      "obs_mean_ndvi": 0.5666,
+      "obs_mean_tmax": 29.84,
+      "obs_mean_vpd": 0.7,
+      "mean_rainfall_mm": 1.55,
+      "irrigation_events": 574,
+      "fertilizer_events": 222,
+      "valid_sugarcane_pest_alerts": 619
+    }
+  ],
+  "soil_cohort_comparison": {
+    "available_cohort": {
+      "farmer_count": 151,
+      "obs_per_farmer": {
+        "n": 151,
+        "mean": 234.0795,
+        "std": 79.8117,
+        "min": 46.0,
+        "p25": 181.5,
+        "median": 230.0,
+        "p75": 276.5,
+        "p95": 360.0,
+        "max": 686.0
+      },
+      "mean_ndvi_per_farmer": {
+        "n": 149,
+        "mean": 0.4974,
+        "std": 0.1235,
+        "min": 0.1711,
+        "p25": 0.4049,
+        "median": 0.4885,
+        "p75": 0.602,
+        "p95": 0.6795,
+        "max": 0.7439
+      },
+      "pest_alerts_per_farmer": {
+        "n": 151,
+        "mean": 25.7483,
+        "std": 20.2995,
+        "min": 0.0,
+        "p25": 8.0,
+        "median": 24.0,
+        "p75": 42.0,
+        "p95": 59.0,
+        "max": 78.0
+      }
+    },
+    "missing_cohort": {
+      "farmer_count": 53,
+      "obs_per_farmer": {
+        "n": 53,
+        "mean": 191.434,
+        "std": 86.5693,
+        "min": 3.0,
+        "p25": 142.0,
+        "median": 181.0,
+        "p75": 231.0,
+        "p95": 328.6,
+        "max": 373.0
+      },
+      "mean_ndvi_per_farmer": {
+        "n": 32,
+        "mean": 0.4899,
+        "std": 0.1223,
+        "min": 0.2694,
+        "p25": 0.4045,
+        "median": 0.5001,
+        "p75": 0.5922,
+        "p95": 0.646,
+        "max": 0.7615
+      },
+      "pest_alerts_per_farmer": {
+        "n": 53,
+        "mean": 12.6038,
+        "std": 16.9565,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 3.0,
+        "p75": 24.0,
+        "p95": 49.8,
+        "max": 57.0
+      }
+    }
+  },
+  "pest_family_counts": {
+    "Mosaic": 1166,
+    "Woolly_Aphid": 687,
+    "Borer": 686,
+    "Other_Sugarcane_Disease": 498,
+    "Mite": 475,
+    "Whitefly": 301,
+    "Pyrilla": 286,
+    "Yellow_Leaf": 252,
+    "Aphids": 205
+  },
+  "pest_vs_non_alert_environment": {
+    "t_max": {
+      "alert_days": {
+        "n": 4285,
+        "mean": 32.5825,
+        "std": 3.6498,
+        "min": 18.22,
+        "p25": 29.59,
+        "median": 32.79,
+        "p75": 35.56,
+        "p95": 38.078,
+        "max": 42.81
+      },
+      "non_alert_days": {
+        "n": 36145,
+        "mean": 32.6165,
+        "std": 4.2733,
+        "min": 9.44,
+        "p25": 29.32,
+        "median": 32.17,
+        "p75": 36.04,
+        "p95": 39.47,
+        "max": 49.98
+      }
+    },
+    "t_min": {
+      "alert_days": {
+        "n": 4285,
+        "mean": 19.3044,
+        "std": 4.184,
+        "min": 5.53,
+        "p25": 16.22,
+        "median": 20.78,
+        "p75": 22.5,
+        "p95": 24.388,
+        "max": 27.73
+      },
+      "non_alert_days": {
+        "n": 36145,
+        "mean": 19.6117,
+        "std": 4.4854,
+        "min": 2.83,
+        "p25": 16.8,
+        "median": 21.13,
+        "p75": 22.67,
+        "p95": 24.96,
+        "max": 41.56
+      }
+    },
+    "h_max": {
+      "alert_days": {
+        "n": 4285,
+        "mean": 87.7924,
+        "std": 11.7787,
+        "min": 31.75,
+        "p25": 82.29,
+        "median": 92.26,
+        "p75": 96.59,
+        "p95": 99.12,
+        "max": 100.0
+      },
+      "non_alert_days": {
+        "n": 36145,
+        "mean": 86.9833,
+        "std": 11.9567,
+        "min": 22.12,
+        "p25": 81.08,
+        "median": 91.37,
+        "p75": 95.87,
+        "p95": 98.74,
+        "max": 100.0
+      }
+    },
+    "lw_max": {
+      "alert_days": {
+        "n": 4276,
+        "mean": 4.2919,
+        "std": 11.739,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 4.0,
+        "p95": 22.0,
+        "max": 100.0
+      },
+      "non_alert_days": {
+        "n": 35946,
+        "mean": 4.8413,
+        "std": 11.5002,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 5.0,
+        "p95": 26.0,
+        "max": 100.0
+      }
+    },
+    "vpd": {
+      "alert_days": {
+        "n": 4285,
+        "mean": 1.1785,
+        "std": 0.6695,
+        "min": 0.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "p95": 2.0,
+        "max": 4.0
+      },
+      "non_alert_days": {
+        "n": 36145,
+        "mean": 1.2513,
+        "std": 0.7078,
+        "min": 0.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "p95": 3.0,
+        "max": 6.0
+      }
+    },
+    "rainfall_mm": {
+      "alert_days": {
+        "n": 4508,
+        "mean": 2.8992,
+        "std": 10.2705,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.3,
+        "p95": 18.0,
+        "max": 119.1
+      },
+      "non_alert_days": {
+        "n": 38428,
+        "mean": 2.036,
+        "std": 8.0431,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p95": 11.7,
+        "max": 170.7
+      }
+    },
+    "sm_min1": {
+      "alert_days": {
+        "n": 4410,
+        "mean": 56.6235,
+        "std": 18.2901,
+        "min": 0.0,
+        "p25": 44.7,
+        "median": 59.0,
+        "p75": 68.875,
+        "p95": 84.6,
+        "max": 90.7
+      },
+      "non_alert_days": {
+        "n": 36665,
+        "mean": 55.2822,
+        "std": 18.7832,
+        "min": 0.0,
+        "p25": 42.8,
+        "median": 57.5,
+        "p75": 68.5,
+        "p95": 84.5,
+        "max": 100.0
+      }
+    },
+    "ndvi": {
+      "alert_days": {
+        "n": 669,
+        "mean": 0.5086,
+        "std": 0.1636,
+        "min": 0.1473,
+        "p25": 0.3775,
+        "median": 0.534,
+        "p75": 0.6304,
+        "p95": 0.7555,
+        "max": 0.8778
+      },
+      "non_alert_days": {
+        "n": 4847,
+        "mean": 0.498,
+        "std": 0.1659,
+        "min": 0.1032,
+        "p25": 0.3686,
+        "median": 0.5104,
+        "p75": 0.6262,
+        "p95": 0.7559,
+        "max": 0.9342
+      }
+    }
+  },
+  "top_fertilizer_inputs": [
+    {
+      "input_name": "Micronutrient Slurry; NPK 24:24:0; Urea",
+      "count": 319
+    },
+    {
+      "input_name": "Micronutrient Slurry; Urea",
+      "count": 256
+    },
+    {
+      "input_name": "Calcium Nitrate; 13:0:45; Boron",
+      "count": 225
+    },
+    {
+      "input_name": "Calcium Nitrate; Boron",
+      "count": 196
+    },
+    {
+      "input_name": "Phosphoric Acid; 0:0:50; Ammonium Sulphate",
+      "count": 176
+    },
+    {
+      "input_name": "Micronutrient Slurry",
+      "count": 138
+    },
+    {
+      "input_name": "Calcium Nitrate",
+      "count": 132
+    },
+    {
+      "input_name": "Ammonium Sulphate; NPK 9:24:24; MOP; Polysulphate; Ferterra",
+      "count": 101
+    },
+    {
+      "input_name": "Phosphoric Acid; Ammonium Sulphate",
+      "count": 97
+    },
+    {
+      "input_name": "Calcium Nitrate; 13:0:45",
+      "count": 88
+    },
+    {
+      "input_name": "Urea; MOP",
+      "count": 83
+    },
+    {
+      "input_name": "NPK 24:24:0; Urea; MOP; 13:0:45",
+      "count": 55
+    }
+  ],
+  "correlations": {
+    "ndvi__vs__evi": {
+      "n": 5609,
+      "r": 0.9012
+    },
+    "ndvi__vs__ndmi": {
+      "n": 5609,
+      "r": 0.916
+    },
+    "ndvi__vs__ndre": {
+      "n": 5609,
+      "r": 0.9813
+    },
+    "ndvi__vs__msi": {
+      "n": 5609,
+      "r": -0.7363
+    },
+    "ndvi__vs__day_after_planting_dap": {
+      "n": 5609,
+      "r": 0.5142
+    },
+    "ndmi__vs__sm_min1": {
+      "n": 5524,
+      "r": -0.0239
+    },
+    "ndmi__vs__vpd": {
+      "n": 5346,
+      "r": -0.0947
+    },
+    "t_max__vs__vpd": {
+      "n": 42757,
+      "r": 0.7847
+    },
+    "t_max__vs__et": {
+      "n": 42757,
+      "r": 0.8331
+    },
+    "h_max__vs__lw_max": {
+      "n": 42525,
+      "r": 0.2307
+    },
+    "rainfall_mm__vs__sm_min1": {
+      "n": 42694,
+      "r": 0.0245
+    }
+  },
+  "level1_showcase_farmers": [
+    {
+      "farmer_id": "RmZt-dWth-OFJi-dHdG-NWpy-Nk4=",
+      "is_blank_farmer_id": false,
+      "plot_count": 2,
+      "district": "Pune",
+      "taluka": "Pune",
+      "sugar_factory": "Shri Chhatrapati SSK Ltd., Bhavaninagar",
+      "total_farm_area_acre": 6.1,
+      "elevation_m": 541.8,
+      "geo_grid_lat": 18.1,
+      "geo_grid_lon": 74.7,
+      "soil_lab_available": true,
+      "observation_count": 686,
+      "date_min": "2025-09-12",
+      "date_max": "2026-08-20",
+      "satellite_obs_count": 110,
+      "mean_observed_ndvi": 0.5103,
+      "irrigation_event_count": 12,
+      "fertilizer_event_count": 52,
+      "valid_sugarcane_pest_alert_count": 64
+    },
+    {
+      "farmer_id": "ZVkz-UVpR-akpI-SlpF-ZktF-aFI=",
+      "is_blank_farmer_id": false,
+      "plot_count": 1,
+      "district": "Dharashiv",
+      "taluka": "Dharashiv",
+      "sugar_factory": "Natural Sugar and Allied Ind. Ltd., Sainagar",
+      "total_farm_area_acre": 2.47,
+      "elevation_m": 698.1,
+      "geo_grid_lat": 18.3,
+      "geo_grid_lon": 76.0,
+      "soil_lab_available": true,
+      "observation_count": 230,
+      "date_min": "2026-01-09",
+      "date_max": "2026-08-26",
+      "satellite_obs_count": 31,
+      "mean_observed_ndvi": 0.381,
+      "irrigation_event_count": 73,
+      "fertilizer_event_count": 16,
+      "valid_sugarcane_pest_alert_count": 78
+    },
+    {
+      "farmer_id": "Z2RE-Y2Zw-NUdG-V0Vp-V0tG-Ujc=",
+      "is_blank_farmer_id": false,
+      "plot_count": 1,
+      "district": "Pune",
+      "taluka": "Pune",
+      "sugar_factory": "Pawar Farm, Katewadi",
+      "total_farm_area_acre": 0.4,
+      "elevation_m": 543.7,
+      "geo_grid_lat": 18.1,
+      "geo_grid_lon": 74.6,
+      "soil_lab_available": false,
+      "observation_count": 373,
+      "date_min": "2025-08-19",
+      "date_max": "2026-08-26",
+      "satellite_obs_count": 0,
+      "mean_observed_ndvi": null,
+      "irrigation_event_count": 24,
+      "fertilizer_event_count": 0,
+      "valid_sugarcane_pest_alert_count": 0
+    },
+    {
+      "farmer_id": "SYNTH_BLANK_7af1dedc23",
+      "is_blank_farmer_id": true,
+      "plot_count": 1,
+      "district": "Kolhapur",
+      "taluka": "Kolhapur",
+      "sugar_factory": "Kallappanna Awade Jawahar Shetkari SSK Ltd. (lessee of Shriram SSKL), Phaltan",
+      "total_farm_area_acre": 1.61,
+      "elevation_m": 630.0,
+      "geo_grid_lat": 17.5,
+      "geo_grid_lon": 74.1,
+      "soil_lab_available": true,
+      "observation_count": 321,
+      "date_min": "2025-10-10",
+      "date_max": "2026-08-26",
+      "satellite_obs_count": 45,
+      "mean_observed_ndvi": 0.6269,
+      "irrigation_event_count": 6,
+      "fertilizer_event_count": 23,
+      "valid_sugarcane_pest_alert_count": 49
+    }
+  ]
+}

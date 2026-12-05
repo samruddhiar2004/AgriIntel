@@ -1,0 +1,56 @@
+{
+  "RULE_ACUTE_MOISTURE_HEAT_CHECK": {
+    "rule_id": "RULE_ACUTE_MOISTURE_HEAT_CHECK",
+    "category": "IRRIGATION_AND_HEAT_STRESS",
+    "priority": "HIGH",
+    "title": "Schedule Root-Zone Moisture & Drip Check",
+    "trigger_description": "Observed canopy moisture stress (NDMI/MSI anomaly) OR high 7-day weather/moisture stress risk (>= 0.60) in active sugarcane stage.",
+    "recommended_action": "Inspect soil moisture probes and drip emitter uniformity in the field; evaluate irrigation scheduling with the agronomist without exceeding site-specific drip capacity.",
+    "requires_agronomist_signoff": true
+  },
+  "RULE_PEST_SCOUTING_ALERT": {
+    "rule_id": "RULE_PEST_SCOUTING_ALERT",
+    "category": "PEST_SURVEILLANCE",
+    "priority": "HIGH",
+    "title": "Targeted Field Pest Scouting Recommended",
+    "trigger_description": "Elevated 7-day pest alert propensity (>= 0.55) or high recent valid sugarcane pest alert density (>= 30 logged alerts).",
+    "recommended_action": "Conduct physical field scouting for dominant regional sugarcane pests (Mosaic, Woolly Aphid, Borers, Mites) before selecting any crop protection action.",
+    "requires_agronomist_signoff": true
+  },
+  "RULE_CANOPY_VIGOR_LAG_AUDIT": {
+    "rule_id": "RULE_CANOPY_VIGOR_LAG_AUDIT",
+    "category": "CROP_NUTRITION_AND_VIGOR",
+    "priority": "MEDIUM",
+    "title": "Investigate Canopy Vigor Lag vs Same-Stage Peers",
+    "trigger_description": "Observed NDVI falls below same-stage 10th percentile or declined >= 0.12 between consecutive satellite passes.",
+    "recommended_action": "Verify soil fertility records, root health, and water distribution against matched peer farms; consult agronomist before any nutrient intervention.",
+    "requires_agronomist_signoff": true
+  },
+  "RULE_SOIL_LAB_TESTING_GAP": {
+    "rule_id": "RULE_SOIL_LAB_TESTING_GAP",
+    "category": "DATA_QUALITY_AND_DIAGNOSTICS",
+    "priority": "MEDIUM",
+    "title": "Collect Baseline Soil Lab Sample",
+    "trigger_description": "Farmer plot has 0 soil laboratory measurements (pH, N, P, K missing).",
+    "recommended_action": "Collect soil lab test (pH, EC, Organic Carbon, Available N/P/K) before formulating nutrient management adjustments.",
+    "requires_agronomist_signoff": false
+  },
+  "RULE_SATELLITE_COVERAGE_GAP": {
+    "rule_id": "RULE_SATELLITE_COVERAGE_GAP",
+    "category": "DATA_QUALITY_AND_MONITORING",
+    "priority": "LOW",
+    "title": "Rely on Ground Scouting (No Satellite Passes Observed)",
+    "trigger_description": "Plot has 0 valid cloud-free satellite observations.",
+    "recommended_action": "Perform periodic visual canopy inspection; avoid remote-sensing-based adjustments until valid satellite passes are acquired.",
+    "requires_agronomist_signoff": false
+  },
+  "RULE_ROUTINE_MONITORING": {
+    "rule_id": "RULE_ROUTINE_MONITORING",
+    "category": "ROUTINE_ADVISORY",
+    "priority": "LOW",
+    "title": "Maintain Current Drip & Scouting Cadence",
+    "trigger_description": "No acute stress, pest propensity spike, or canopy anomaly detected.",
+    "recommended_action": "Continue routine telemetry logging, weekly field walk, and stage-appropriate crop monitoring.",
+    "requires_agronomist_signoff": false
+  }
+}

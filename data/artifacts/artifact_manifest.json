@@ -1,0 +1,254 @@
+{
+  "generated_at_utc": "2026-12-03T05:31:44.711780+00:00",
+  "python_version": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "mlflow_tracking_uri": "file:///C:/Sam%27s%20Work/iot-module/mlruns",
+  "run_metadata": {
+    "seed": 42,
+    "parallel_independent": true,
+    "stage_results": [
+      {
+        "stage": "preprocess",
+        "status": "completed",
+        "duration_sec": 4.51
+      },
+      {
+        "stage": "eda",
+        "status": "completed",
+        "duration_sec": 1.4
+      },
+      {
+        "stage": "crop",
+        "status": "completed",
+        "duration_sec": 0.87
+      },
+      {
+        "stage": "farmer",
+        "status": "completed",
+        "duration_sec": 2.51
+      },
+      {
+        "stage": "causal",
+        "status": "completed",
+        "duration_sec": 31.19
+      },
+      {
+        "stage": "predictive",
+        "status": "completed",
+        "duration_sec": 165.09
+      },
+      {
+        "stage": "recommendations",
+        "status": "completed",
+        "duration_sec": 0.1
+      }
+    ]
+  },
+  "artifact_count": 34,
+  "artifacts": [
+    {
+      "store": "processed",
+      "relative_path": "curated_plot_daily.csv.gz",
+      "size_bytes": 2648673,
+      "sha256": "cdede63d4021136638605f4470f8920289d35a1e61b8b1c108fefc1d233e9aab"
+    },
+    {
+      "store": "processed",
+      "relative_path": "curated_plot_daily.parquet",
+      "size_bytes": 2124552,
+      "sha256": "9cbbd4be2dc9688da8dc83c88852609d6306d1549f99ca0b29a5f36e1d2eb1e1"
+    },
+    {
+      "store": "processed",
+      "relative_path": "dim_farmers.csv",
+      "size_bytes": 33013,
+      "sha256": "2b91bd2f8ff897f70a6178478570570ae1026825b506a6909e74aeb6c0a55521"
+    },
+    {
+      "store": "processed",
+      "relative_path": "dim_farmers.json",
+      "size_bytes": 134740,
+      "sha256": "dd5766d885238092157a6c33923ca8cb8c9ce518f31b0017b153a3413591ca76"
+    },
+    {
+      "store": "processed",
+      "relative_path": "dim_farmers.parquet",
+      "size_bytes": 27989,
+      "sha256": "425f2a4899128b7ef4c7775638b5b1f2e3d8e2c0ec053cb98eb3d2b0dbfc3c80"
+    },
+    {
+      "store": "processed",
+      "relative_path": "dim_plots.csv",
+      "size_bytes": 60070,
+      "sha256": "525becc89464a5c4681eeebe236b9c5b97edfb6d2f7b16c9a9c598932abb2379"
+    },
+    {
+      "store": "processed",
+      "relative_path": "dim_plots.json",
+      "size_bytes": 210348,
+      "sha256": "d92654bf6da30b759d6b76671f4db994d75a94997578ab44a56c576724756f30"
+    },
+    {
+      "store": "processed",
+      "relative_path": "dim_plots.parquet",
+      "size_bytes": 42451,
+      "sha256": "e4c2c86e1c5e8d7f17972f305578de15372201d330e74fe48a942db6b08041cb"
+    },
+    {
+      "store": "processed",
+      "relative_path": "eda_summary.json",
+      "size_bytes": 45667,
+      "sha256": "460ec8b9ab5db07e7eb71f847d7a6e32beea495f1d76c821059b8493d419e70b"
+    },
+    {
+      "store": "processed",
+      "relative_path": "phase1_quality_report.json",
+      "size_bytes": 2695,
+      "sha256": "c23a7a0275c5380a3b19c80fbda4758b8910ff84bbc4a832550b736a7b902ede"
+    },
+    {
+      "store": "processed",
+      "relative_path": "weather_station_daily.csv.gz",
+      "size_bytes": 18871,
+      "sha256": "b10b978560b4dfb13e42af838a6ffc301fac73f989853567e28bc11eeefd8d91"
+    },
+    {
+      "store": "processed",
+      "relative_path": "weather_station_daily.parquet",
+      "size_bytes": 78192,
+      "sha256": "228b6ed6648ff19290cfc5c8fa7500098b8d9331ffeb7f596e2e9420f1131d94"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "artifact_manifest.json",
+      "size_bytes": 7447,
+      "sha256": "a5934476ba04f257c7c6f9782206156079a9dca35f428c60c6f0e7e01a863e92"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "causal/C1_irrigation_to_ndmi_model.joblib",
+      "size_bytes": 527973,
+      "sha256": "2f75129d8516299e840ca67a20f584fcfdfd0fbe7a133b5508a4b27ad84f3897"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "causal/C2_nitrogen_to_ndvi_model.joblib",
+      "size_bytes": 437954,
+      "sha256": "b66618aedf109908f85eea8ba82b3e135df419a5ae1c5696940d80a03a3f95aa"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "causal/C3_irrigation_to_pest_exploratory_model.joblib",
+      "size_bytes": 676058,
+      "sha256": "187ef735da17e5a17a62b7c741425af50f2f2cb24bdfd69344ba6e1b7b3a80ae"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "causal/causal_summary.json",
+      "size_bytes": 17691,
+      "sha256": "4e29eedefe97623e11e0469eef1e20651e6c47068682acd3d1a68b672f0ccff3"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "causal/farmer_cate_summaries.json",
+      "size_bytes": 58937,
+      "sha256": "bfce8ce393839a1f23fd4e469bc9303274e16eaf526d89660cdf5da0896b646b"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "crop/crop_summary.json",
+      "size_bytes": 44763,
+      "sha256": "a751db744a32eb1a5c41ac25a314c57209f8a30d76422c24fb3648aaa2280a18"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "crop/plot_crop_conditions.json",
+      "size_bytes": 140374,
+      "sha256": "5cbdea868aa388807006757ad36ad8057874186bad1d0ddbfc9181568a3da867"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "farmer/cluster_summary.json",
+      "size_bytes": 4081,
+      "sha256": "0657209bee488c62b8a982807618c8ef14dbbeb66984c0b1d134873936fe75d7"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "farmer/farmer_profiles.json",
+      "size_bytes": 947224,
+      "sha256": "546c15594ad12b9e15607269ac264098dfcdaaf85f61970d4106f3ad24d1bce4"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "farmer/farmer_segmentation_model.joblib",
+      "size_bytes": 3633,
+      "sha256": "299d663c5ab82630432f36aa4a13ad462651e5b5e440067b2b1dbfd60af1c166"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "farmer/regional_benchmarks.json",
+      "size_bytes": 35188,
+      "sha256": "a064400cd8f84e61df65c5f7219bea14183d124cffb01701b2f77863b70c992a"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "predictive/farmer_risk_summaries.json",
+      "size_bytes": 48255,
+      "sha256": "140a04105a00399009f2181f083ce64b1525d6c4d4b45edb5688def9937b748a"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "predictive/P1_pest_alert_7d_best_model.joblib",
+      "size_bytes": 10139202,
+      "sha256": "1842f99dd594e65ca73344a1d74c020deefd2f1ecb85e5064f96874413da8165"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "predictive/P2_pest_family_best_model.joblib",
+      "size_bytes": 20096518,
+      "sha256": "84a385446dc233826b904e1d2de9dbada9f5578c17e1a5e66468fab4a476748f"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "predictive/P3_weather_moisture_stress_7d_best_model.joblib",
+      "size_bytes": 292347,
+      "sha256": "392a7f8bc126df53f7e4ba7ac9e402184b088e24534228b4fc898109ed34d327"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "predictive/P4_isolation_forest.joblib",
+      "size_bytes": 2251632,
+      "sha256": "db2dbd112013ea850e00ec720d556ea84c1b8b12eda614ed96e947d8c27ce6cf"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "predictive/plot_risk_summaries.json",
+      "size_bytes": 315541,
+      "sha256": "d706ace9a6aea8d47cff33a530898617aeed64298d5726ed3f80642666a921bb"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "predictive/predictive_summary.json",
+      "size_bytes": 13918,
+      "sha256": "1af1c216d92d01d7264b60d45362cb79576fba09ebe5ec906076fcb393895b40"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "recommendations/agronomic_rules_catalog.json",
+      "size_bytes": 3275,
+      "sha256": "fdcf02fba3a3ecaa695f387d4f6789924f174d8ad960158118533d8c36065593"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "recommendations/farmer_recommendations.json",
+      "size_bytes": 1788523,
+      "sha256": "211c194322867cb76febed8f50e26c1b72cd4bbca247c07220cfe83312502eb7"
+    },
+    {
+      "store": "artifacts",
+      "relative_path": "recommendations/population_triage.json",
+      "size_bytes": 2280,
+      "sha256": "6571a3027d2c9f2d6ba71eaafd3ac76239307f0409c7dec2e59fa77932509435"
+    }
+  ]
+}

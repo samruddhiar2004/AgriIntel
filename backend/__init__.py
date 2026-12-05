@@ -1,0 +1,1 @@
+"""AgriIntel FastAPI Backend Application."""

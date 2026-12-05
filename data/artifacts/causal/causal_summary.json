@@ -1,0 +1,570 @@
+{
+  "experiments": {
+    "C1_irrigation_to_ndmi": {
+      "experiment_id": "C1_irrigation_to_ndmi",
+      "title": "Irrigation Intervention -> Subsequent Canopy Moisture (\u0394NDMI)",
+      "backend": "native_crossfitted_dml_rlearner",
+      "treatment": "Irrigation Applied in [t+1..t+7] (Binary > 0 L/ac)",
+      "outcome": "Subsequent Canopy Moisture Change (NDMI_post - NDMI_pre at t+8..t+22)",
+      "confidence_level": "VALIDATED_OBSERVATIONAL",
+      "n_episodes": 1614,
+      "n_farmers": 180,
+      "n_plots": 186,
+      "dag_verification": {
+        "is_dag": true,
+        "backdoor_paths_blocked": true,
+        "adjustment_set_size": 12
+      },
+      "dag": {
+        "nodes": [
+          {
+            "id": "weather_pre",
+            "label": "Pre-Treatment Weather (Rain, Tmax, VPD, ET)",
+            "role": "confounder"
+          },
+          {
+            "id": "soil_pre",
+            "label": "Pre-Treatment Soil Moisture & Lab Flag",
+            "role": "confounder"
+          },
+          {
+            "id": "crop_pre",
+            "label": "Baseline Canopy (NDVI_pre, NDMI_pre, DAP, Stage)",
+            "role": "confounder"
+          },
+          {
+            "id": "irrig_applied_7d",
+            "label": "Irrigation Intervention (t+1..t+7)",
+            "role": "treatment"
+          },
+          {
+            "id": "delta_ndmi",
+            "label": "Subsequent \u0394NDMI (t+8..t+22)",
+            "role": "outcome"
+          }
+        ],
+        "edges": [
+          {
+            "source": "weather_pre",
+            "target": "irrig_applied_7d"
+          },
+          {
+            "source": "weather_pre",
+            "target": "delta_ndmi"
+          },
+          {
+            "source": "soil_pre",
+            "target": "irrig_applied_7d"
+          },
+          {
+            "source": "soil_pre",
+            "target": "delta_ndmi"
+          },
+          {
+            "source": "crop_pre",
+            "target": "irrig_applied_7d"
+          },
+          {
+            "source": "crop_pre",
+            "target": "delta_ndmi"
+          },
+          {
+            "source": "irrig_applied_7d",
+            "target": "delta_ndmi"
+          }
+        ]
+      },
+      "overlap_diagnostics": {
+        "treated_count": 561,
+        "control_count": 1053,
+        "treated_rate": 0.3476,
+        "ps_p05": 0.0423,
+        "ps_median": 0.2689,
+        "ps_p95": 0.8492,
+        "common_support_fraction_05_95": 0.9114
+      },
+      "estimates": {
+        "backdoor_linear_ate": -0.004588,
+        "linear_dml": {
+          "ate": -0.00376,
+          "ci_95": [
+            -0.009785,
+            0.002265
+          ]
+        },
+        "causal_forest_rlearner": {
+          "ate": -0.001343,
+          "ci_95": [
+            -0.009811,
+            0.004481
+          ],
+          "trimmed_common_support_ate": -0.003819,
+          "cate_quantiles": {
+            "min": -0.052341,
+            "p25": -0.014606,
+            "median": -0.003092,
+            "p75": 0.011684,
+            "max": 0.057549
+          }
+        }
+      },
+      "heterogeneity_by_stage": [
+        {
+          "stage": "Germination",
+          "n_episodes": 101,
+          "n_farmers": 45,
+          "mean_cate": 0.017544,
+          "median_cate": 0.016024
+        },
+        {
+          "stage": "Grand Growth",
+          "n_episodes": 909,
+          "n_farmers": 175,
+          "mean_cate": -0.00304,
+          "median_cate": -0.005245
+        },
+        {
+          "stage": "Ripening & Maturity",
+          "n_episodes": 213,
+          "n_farmers": 45,
+          "mean_cate": -0.001953,
+          "median_cate": -0.000724
+        },
+        {
+          "stage": "Tillering",
+          "n_episodes": 391,
+          "n_farmers": 120,
+          "mean_cate": -0.001944,
+          "median_cate": -0.004035
+        }
+      ],
+      "heterogeneity_drivers": [
+        {
+          "feature": "sm_min1_pre",
+          "importance": 0.2902
+        },
+        {
+          "feature": "ndmi_pre",
+          "importance": 0.263
+        },
+        {
+          "feature": "day_after_planting_dap",
+          "importance": 0.2255
+        },
+        {
+          "feature": "farm_area_acre",
+          "importance": 0.1186
+        },
+        {
+          "feature": "vpd_mean_pre7d",
+          "importance": 0.1027
+        }
+      ],
+      "refutations": [
+        {
+          "refuter": "placebo_treatment",
+          "estimated_effect": -0.004588,
+          "new_effect": 4e-06,
+          "p_value": 0.12,
+          "summary": "Placebo permutation mean=0.000004 (expected ~0)"
+        },
+        {
+          "refuter": "random_common_cause",
+          "estimated_effect": -0.004588,
+          "new_effect": -0.004552,
+          "p_value": 0.96,
+          "summary": "Random common cause mean=-0.004552 (expected ~-0.004588)"
+        },
+        {
+          "refuter": "data_subset",
+          "estimated_effect": -0.004588,
+          "new_effect": -0.004967,
+          "p_value": 0.72,
+          "summary": "80% subset mean=-0.004967 (std=0.001163)"
+        }
+      ],
+      "assumptions": [
+        "Strict temporal ordering: confounders <= t0, treatment in (t0, t0+7], outcome at next observed satellite pass in [t0+8, t0+22].",
+        "Conditional ignorability (unconfoundedness) given observed pre-treatment weather, soil moisture, canopy baseline, DAP, and topography.",
+        "SUTVA: one plot's irrigation does not alter neighboring plots' satellite pixel reflectance.",
+        "Positivity: both irrigated and non-irrigated episodes occur across weather and DAP strata."
+      ],
+      "limitations": [
+        "Does NOT estimate yield effects (actual yield columns are 100% unpopulated).",
+        "Unobserved farmer management skill, irrigation timing within the 7-day window, and pump pressure may leave residual confounding.",
+        "Restricted to episodes with cloud-free satellite passes both at baseline t0 and within [t0+8, t0+22].",
+        "Extreme raw irrigation values (>1.5M L/ac) were winsorized in continuous dose checks."
+      ]
+    },
+    "C2_nitrogen_to_ndvi": {
+      "experiment_id": "C2_nitrogen_to_ndvi",
+      "title": "Nitrogen/Fertilizer Application -> Subsequent Canopy Vigor (\u0394NDVI)",
+      "backend": "native_crossfitted_dml_rlearner",
+      "treatment": "Nitrogen Fertilizer Applied in [t+1..t+14] (Binary N > 0 kg)",
+      "outcome": "Subsequent Vegetation Vigor Change (NDVI_post - NDVI_pre at t+15..t+35)",
+      "confidence_level": "VALIDATED_OBSERVATIONAL",
+      "n_episodes": 1102,
+      "n_farmers": 180,
+      "n_plots": 186,
+      "dag_verification": {
+        "is_dag": true,
+        "backdoor_paths_blocked": true,
+        "adjustment_set_size": 11
+      },
+      "dag": {
+        "nodes": [
+          {
+            "id": "climate_water_pre",
+            "label": "Pre-Treatment Rain, Irrigation, Tmax, VPD",
+            "role": "confounder"
+          },
+          {
+            "id": "crop_pre",
+            "label": "Baseline Canopy (NDVI_pre, NDRE_pre, DAP, Stage)",
+            "role": "confounder"
+          },
+          {
+            "id": "farm_context",
+            "label": "Farm Area, Elevation, Soil Lab Flag",
+            "role": "confounder"
+          },
+          {
+            "id": "n_applied_14d_binary",
+            "label": "Nitrogen Application (t+1..t+14)",
+            "role": "treatment"
+          },
+          {
+            "id": "delta_ndvi",
+            "label": "Subsequent \u0394NDVI (t+15..t+35)",
+            "role": "outcome"
+          }
+        ],
+        "edges": [
+          {
+            "source": "climate_water_pre",
+            "target": "n_applied_14d_binary"
+          },
+          {
+            "source": "climate_water_pre",
+            "target": "delta_ndvi"
+          },
+          {
+            "source": "crop_pre",
+            "target": "n_applied_14d_binary"
+          },
+          {
+            "source": "crop_pre",
+            "target": "delta_ndvi"
+          },
+          {
+            "source": "farm_context",
+            "target": "n_applied_14d_binary"
+          },
+          {
+            "source": "farm_context",
+            "target": "delta_ndvi"
+          },
+          {
+            "source": "n_applied_14d_binary",
+            "target": "delta_ndvi"
+          }
+        ]
+      },
+      "overlap_diagnostics": {
+        "treated_count": 705,
+        "control_count": 397,
+        "treated_rate": 0.6397,
+        "ps_p05": 0.0041,
+        "ps_median": 0.7302,
+        "ps_p95": 0.8404,
+        "common_support_fraction_05_95": 0.8648
+      },
+      "estimates": {
+        "backdoor_linear_ate": -7.9e-05,
+        "linear_dml": {
+          "ate": -0.002346,
+          "ci_95": [
+            -0.020203,
+            0.015511
+          ]
+        },
+        "causal_forest_rlearner": {
+          "ate": 4.4e-05,
+          "ci_95": [
+            -0.021995,
+            0.012647
+          ],
+          "trimmed_common_support_ate": 0.00203,
+          "cate_quantiles": {
+            "min": -0.127372,
+            "p25": -0.023312,
+            "median": -0.003882,
+            "p75": 0.019245,
+            "max": 0.136815
+          }
+        }
+      },
+      "heterogeneity_by_stage": [
+        {
+          "stage": "Germination",
+          "n_episodes": 75,
+          "n_farmers": 45,
+          "mean_cate": -0.013457,
+          "median_cate": -0.011959
+        },
+        {
+          "stage": "Grand Growth",
+          "n_episodes": 618,
+          "n_farmers": 175,
+          "mean_cate": -0.007816,
+          "median_cate": -0.007486
+        },
+        {
+          "stage": "Ripening & Maturity",
+          "n_episodes": 142,
+          "n_farmers": 45,
+          "mean_cate": 0.051634,
+          "median_cate": 0.054426
+        },
+        {
+          "stage": "Tillering",
+          "n_episodes": 267,
+          "n_farmers": 120,
+          "mean_cate": -0.005408,
+          "median_cate": -0.0061
+        }
+      ],
+      "heterogeneity_drivers": [
+        {
+          "feature": "day_after_planting_dap",
+          "importance": 0.2847
+        },
+        {
+          "feature": "rain_sum_pre14d",
+          "importance": 0.2626
+        },
+        {
+          "feature": "ndvi_pre",
+          "importance": 0.1999
+        },
+        {
+          "feature": "farm_area_acre",
+          "importance": 0.1528
+        },
+        {
+          "feature": "irrigation_sum_pre14d",
+          "importance": 0.1
+        }
+      ],
+      "refutations": [
+        {
+          "refuter": "placebo_treatment",
+          "estimated_effect": -7.9e-05,
+          "new_effect": -2e-06,
+          "p_value": 0.0,
+          "summary": "Placebo permutation mean=-0.000002 (expected ~0)"
+        },
+        {
+          "refuter": "random_common_cause",
+          "estimated_effect": -7.9e-05,
+          "new_effect": -7.9e-05,
+          "p_value": 0.72,
+          "summary": "Random common cause mean=-0.000079 (expected ~-0.000079)"
+        },
+        {
+          "refuter": "data_subset",
+          "estimated_effect": -7.9e-05,
+          "new_effect": -7.8e-05,
+          "p_value": 0.64,
+          "summary": "80% subset mean=-0.000078 (std=0.000013)"
+        }
+      ],
+      "assumptions": [
+        "Strict temporal ordering: confounders <= t0, fertilizer event in (t0, t0+14], outcome at next observed pass in [t0+15, t0+35].",
+        "Conditional ignorability given prior NDVI/NDRE, 14-day rainfall/irrigation/weather, DAP, stage, and farm size.",
+        "Positivity across growth stages and rainfall regimes."
+      ],
+      "limitations": [
+        "Does NOT estimate yield effects (no actual yield observations).",
+        "Fertilizer records cover 132 of 204 farmers; unreported applications in non-logging farms may attenuate contrast.",
+        "Soil lab Nitrogen is missing for 53 farmers; soil_lab_available is adjusted for rather than dropping missing farmers."
+      ]
+    },
+    "C3_irrigation_to_pest_exploratory": {
+      "experiment_id": "C3_irrigation_to_pest_exploratory",
+      "title": "[Exploratory] Irrigation Intervention -> Subsequent Pest Alert Incidence",
+      "backend": "native_crossfitted_dml_rlearner",
+      "treatment": "Irrigation Applied in [t+1..t+7] (Binary > 0 L/ac)",
+      "outcome": "Subsequent Sugarcane Pest Alert Logged in [t+8..t+21]",
+      "confidence_level": "EXPLORATORY",
+      "n_episodes": 2142,
+      "n_farmers": 158,
+      "n_plots": 164,
+      "dag_verification": {
+        "is_dag": true,
+        "backdoor_paths_blocked": true,
+        "adjustment_set_size": 9
+      },
+      "dag": {
+        "nodes": [
+          {
+            "id": "microclimate_pre",
+            "label": "Pre-Treatment Tmax, Humidity, Leaf Wetness, VPD, Rain",
+            "role": "confounder"
+          },
+          {
+            "id": "soil_crop_pre",
+            "label": "Soil Moisture, DAP, Stage, Elevation",
+            "role": "confounder"
+          },
+          {
+            "id": "irrig_applied_7d",
+            "label": "Irrigation Intervention (t+1..t+7)",
+            "role": "treatment"
+          },
+          {
+            "id": "pest_alert_next_8_21d",
+            "label": "Subsequent Pest Alert (t+8..t+21)",
+            "role": "outcome"
+          }
+        ],
+        "edges": [
+          {
+            "source": "microclimate_pre",
+            "target": "irrig_applied_7d"
+          },
+          {
+            "source": "microclimate_pre",
+            "target": "pest_alert_next_8_21d"
+          },
+          {
+            "source": "soil_crop_pre",
+            "target": "irrig_applied_7d"
+          },
+          {
+            "source": "soil_crop_pre",
+            "target": "pest_alert_next_8_21d"
+          },
+          {
+            "source": "irrig_applied_7d",
+            "target": "pest_alert_next_8_21d"
+          }
+        ]
+      },
+      "overlap_diagnostics": {
+        "treated_count": 688,
+        "control_count": 1454,
+        "treated_rate": 0.3212,
+        "ps_p05": 0.0368,
+        "ps_median": 0.2507,
+        "ps_p95": 0.8324,
+        "common_support_fraction_05_95": 0.8996
+      },
+      "estimates": {
+        "backdoor_linear_ate": -0.029885,
+        "linear_dml": {
+          "ate": -0.013254,
+          "ci_95": [
+            -0.065482,
+            0.038975
+          ]
+        },
+        "causal_forest_rlearner": {
+          "ate": -0.019544,
+          "ci_95": [
+            -0.056298,
+            0.022968
+          ],
+          "trimmed_common_support_ate": -0.008491,
+          "cate_quantiles": {
+            "min": -0.404928,
+            "p25": -0.136006,
+            "median": -0.01814,
+            "p75": 0.085199,
+            "max": 0.527528
+          }
+        }
+      },
+      "heterogeneity_by_stage": [
+        {
+          "stage": "Germination",
+          "n_episodes": 97,
+          "n_farmers": 44,
+          "mean_cate": -0.016316,
+          "median_cate": -0.015555
+        },
+        {
+          "stage": "Grand Growth",
+          "n_episodes": 1303,
+          "n_farmers": 158,
+          "mean_cate": -0.040032,
+          "median_cate": -0.042678
+        },
+        {
+          "stage": "Ripening & Maturity",
+          "n_episodes": 330,
+          "n_farmers": 55,
+          "mean_cate": 0.048544,
+          "median_cate": 0.039344
+        },
+        {
+          "stage": "Tillering",
+          "n_episodes": 412,
+          "n_farmers": 101,
+          "mean_cate": -0.010047,
+          "median_cate": -0.013957
+        }
+      ],
+      "heterogeneity_drivers": [
+        {
+          "feature": "t_max_pre",
+          "importance": 0.2769
+        },
+        {
+          "feature": "day_after_planting_dap",
+          "importance": 0.2719
+        },
+        {
+          "feature": "h_max_pre",
+          "importance": 0.2294
+        },
+        {
+          "feature": "sm_min1_pre",
+          "importance": 0.2217
+        }
+      ],
+      "refutations": [
+        {
+          "refuter": "placebo_treatment",
+          "estimated_effect": -0.029885,
+          "new_effect": -0.004948,
+          "p_value": 0.12,
+          "summary": "Placebo permutation mean=-0.004948 (expected ~0)"
+        },
+        {
+          "refuter": "random_common_cause",
+          "estimated_effect": -0.029885,
+          "new_effect": -0.030037,
+          "p_value": 0.88,
+          "summary": "Random common cause mean=-0.030037 (expected ~-0.029885)"
+        },
+        {
+          "refuter": "data_subset",
+          "estimated_effect": -0.029885,
+          "new_effect": -0.029665,
+          "p_value": 0.96,
+          "summary": "80% subset mean=-0.029665 (std=0.014246)"
+        }
+      ],
+      "assumptions": [
+        "Restricted to active crop rows from 2026-01-01 onward among farmers with pest-alert system coverage.",
+        "Temporal ordering: weather & moisture <= t0, irrigation in (t0, t0+7], pest alert outcome in [t0+8, t0+21]."
+      ],
+      "limitations": [
+        "EXPLORATORY ONLY: Outcome reflects pest-alert triggers, not verified entomological scouting.",
+        "Farmers who irrigate more frequently may also have higher digital engagement/alert reporting."
+      ]
+    }
+  },
+  "farmers_with_cate_estimates": 185
+}

@@ -1,0 +1,27 @@
+{
+  "project": "AgriIntel",
+  "seed": 42,
+  "stages": [
+    "preprocess",
+    "eda",
+    "predictive",
+    "causal",
+    "farmer",
+    "crop",
+    "recommendations"
+  ],
+  "predictive_experiment_grid": {
+    "tasks": ["P1_pest_alert_7d", "P2_pest_family", "P3_weather_moisture_stress_7d"],
+    "models": ["logistic_regression", "random_forest", "xgboost", "catboost"],
+    "validation": ["chronological_holdout_25pct", "stratified_group_5fold_farmer_id"]
+  },
+  "causal_experiment_grid": {
+    "experiments": ["C1_irrigation_to_ndmi", "C2_nitrogen_to_ndvi", "C3_irrigation_to_pest_exploratory"],
+    "estimators": ["dowhy_econml_or_native_dml", "causal_forest_rlearner"],
+    "refutations": ["placebo_treatment", "random_common_cause", "data_subset"]
+  },
+  "farmer_clustering_grid": {
+    "k_range": [3, 4, 5, 6],
+    "metrics": ["silhouette_score", "davies_bouldin_index"]
+  }
+}

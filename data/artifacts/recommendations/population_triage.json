@@ -1,0 +1,118 @@
+{
+  "ruleset_version": "agronomic-rules-v1.0",
+  "total_farmers": 204,
+  "priority_counts": {
+    "HIGH": 93,
+    "MEDIUM": 57,
+    "LOW": 54
+  },
+  "pending_agronomist_review_count": 114,
+  "rule_trigger_counts": {
+    "RULE_ACUTE_MOISTURE_HEAT_CHECK": 25,
+    "RULE_PEST_SCOUTING_ALERT": 76,
+    "RULE_CANOPY_VIGOR_LAG_AUDIT": 46,
+    "RULE_SOIL_LAB_TESTING_GAP": 53,
+    "RULE_SATELLITE_COVERAGE_GAP": 22,
+    "RULE_ROUTINE_MONITORING": 53
+  },
+  "by_district": [
+    {
+      "district": "Pune",
+      "HIGH": 19,
+      "MEDIUM": 34,
+      "LOW": 16,
+      "total_farmers": 69
+    },
+    {
+      "district": "Sangli",
+      "HIGH": 16,
+      "MEDIUM": 1,
+      "LOW": 4,
+      "total_farmers": 21
+    },
+    {
+      "district": "Kolhapur",
+      "HIGH": 13,
+      "MEDIUM": 1,
+      "LOW": 1,
+      "total_farmers": 15
+    },
+    {
+      "district": "Dharashiv",
+      "HIGH": 12,
+      "MEDIUM": 9,
+      "LOW": 11,
+      "total_farmers": 32
+    },
+    {
+      "district": "Hingoli",
+      "HIGH": 9,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "total_farmers": 9
+    },
+    {
+      "district": "Ahilyanagar",
+      "HIGH": 5,
+      "MEDIUM": 2,
+      "LOW": 7,
+      "total_farmers": 14
+    },
+    {
+      "district": "Satara",
+      "HIGH": 4,
+      "MEDIUM": 4,
+      "LOW": 5,
+      "total_farmers": 13
+    },
+    {
+      "district": "Jalna",
+      "HIGH": 4,
+      "MEDIUM": 1,
+      "LOW": 2,
+      "total_farmers": 7
+    },
+    {
+      "district": "Beed",
+      "HIGH": 4,
+      "MEDIUM": 0,
+      "LOW": 2,
+      "total_farmers": 6
+    },
+    {
+      "district": "Solapur",
+      "HIGH": 3,
+      "MEDIUM": 0,
+      "LOW": 2,
+      "total_farmers": 5
+    },
+    {
+      "district": "Nanded",
+      "HIGH": 3,
+      "MEDIUM": 0,
+      "LOW": 1,
+      "total_farmers": 4
+    },
+    {
+      "district": "Chhatrapati Sambhajinagar",
+      "HIGH": 1,
+      "MEDIUM": 3,
+      "LOW": 3,
+      "total_farmers": 7
+    },
+    {
+      "district": "Parbhani",
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 0,
+      "total_farmers": 1
+    },
+    {
+      "district": "Latur",
+      "HIGH": 0,
+      "MEDIUM": 1,
+      "LOW": 0,
+      "total_farmers": 1
+    }
+  ]
+}

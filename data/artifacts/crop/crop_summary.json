@@ -1,0 +1,1870 @@
+{
+  "crop": "Sugarcane",
+  "variety": "Co 86032",
+  "vegetation_indices_tracked": [
+    "ndvi",
+    "evi",
+    "ndwi",
+    "reci",
+    "ndre",
+    "ndmi",
+    "lswi",
+    "savi",
+    "msi",
+    "tgi",
+    "cig"
+  ],
+  "measurement_completeness": {
+    "total_farm_plot_days": 45492,
+    "satellite_observed_days": 5609,
+    "satellite_missing_days": 39883,
+    "weather_observed_days": 42757,
+    "soil_moisture_1_valid_days": 42436,
+    "soil_moisture_2_observed_days": 39678,
+    "soil_lab_populated_days": 35346,
+    "irrigation_event_days": 8566,
+    "plots_with_no_satellite_data": 22,
+    "plots_with_anomalous_stress": 49,
+    "plots_normal_observed": 139
+  },
+  "by_stage": [
+    {
+      "stage": "Pre-Planting",
+      "farmer_count": 40,
+      "plot_count": 40,
+      "observation_count": 2350,
+      "satellite_obs_count": 93,
+      "satellite_coverage_pct": 3.96,
+      "mean_tmax": 29.43,
+      "mean_vpd": 0.95,
+      "mean_et": 2.83,
+      "mean_sm_min1": 49.82,
+      "indices": {
+        "ndvi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.4358,
+          "p25": 0.2567,
+          "median": 0.4311,
+          "p75": 0.6215
+        },
+        "evi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.2518,
+          "p25": 0.1113,
+          "median": 0.2275,
+          "p75": 0.3685
+        },
+        "ndwi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": -0.4205,
+          "p25": -0.4801,
+          "median": -0.4412,
+          "p75": -0.3929
+        },
+        "reci": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 1.4669,
+          "p25": 0.4314,
+          "median": 0.8815,
+          "p75": 2.1084
+        },
+        "ndre": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.2936,
+          "p25": 0.1527,
+          "median": 0.2394,
+          "p75": 0.445
+        },
+        "ndmi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.1017,
+          "p25": -0.0221,
+          "median": 0.0963,
+          "p75": 0.2119
+        },
+        "lswi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.0736,
+          "p25": -0.066,
+          "median": 0.0652,
+          "p75": 0.1928
+        },
+        "savi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.2458,
+          "p25": 0.1218,
+          "median": 0.2119,
+          "p75": 0.3673
+        },
+        "msi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 1.4346,
+          "p25": 1.1317,
+          "median": 1.2775,
+          "p75": 1.7575
+        },
+        "tgi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": -0.9781,
+          "p25": -1.4027,
+          "median": -0.8927,
+          "p75": -0.4611
+        },
+        "cig": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 2.1537,
+          "p25": 1.1517,
+          "median": 1.7592,
+          "p75": 3.0369
+        }
+      }
+    },
+    {
+      "stage": "Germination",
+      "farmer_count": 71,
+      "plot_count": 73,
+      "observation_count": 1934,
+      "satellite_obs_count": 249,
+      "satellite_coverage_pct": 12.87,
+      "mean_tmax": 29.52,
+      "mean_vpd": 1.09,
+      "mean_et": 3.02,
+      "mean_sm_min1": 52.39,
+      "indices": {
+        "ndvi": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": 0.3109,
+          "p25": 0.2166,
+          "median": 0.262,
+          "p75": 0.3408
+        },
+        "evi": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": 0.1597,
+          "p25": 0.0949,
+          "median": 0.1208,
+          "p75": 0.1753
+        },
+        "ndwi": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": -0.3913,
+          "p25": -0.4583,
+          "median": -0.4071,
+          "p75": -0.3422
+        },
+        "reci": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": 0.778,
+          "p25": 0.3278,
+          "median": 0.4704,
+          "p75": 0.807
+        },
+        "ndre": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": 0.1866,
+          "p25": 0.1212,
+          "median": 0.1555,
+          "p75": 0.2041
+        },
+        "ndmi": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": 0.035,
+          "p25": -0.0534,
+          "median": 0.0009,
+          "p75": 0.0966
+        },
+        "lswi": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": -0.0074,
+          "p25": -0.0967,
+          "median": -0.0457,
+          "p75": 0.0561
+        },
+        "savi": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": 0.162,
+          "p25": 0.1029,
+          "median": 0.1276,
+          "p75": 0.1726
+        },
+        "msi": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": 1.7198,
+          "p25": 1.3887,
+          "median": 1.732,
+          "p75": 1.9857
+        },
+        "tgi": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": -0.6917,
+          "p25": -0.8277,
+          "median": -0.5661,
+          "p75": -0.3137
+        },
+        "cig": {
+          "n_obs": 249,
+          "n_farmers": 46,
+          "mean": 1.4138,
+          "p25": 0.9611,
+          "median": 1.1567,
+          "p75": 1.4985
+        }
+      }
+    },
+    {
+      "stage": "Tillering",
+      "farmer_count": 151,
+      "plot_count": 155,
+      "observation_count": 7839,
+      "satellite_obs_count": 1265,
+      "satellite_coverage_pct": 16.14,
+      "mean_tmax": 33.22,
+      "mean_vpd": 1.43,
+      "mean_et": 3.32,
+      "mean_sm_min1": 60.09,
+      "indices": {
+        "ndvi": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": 0.3897,
+          "p25": 0.2779,
+          "median": 0.3593,
+          "p75": 0.4874
+        },
+        "evi": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": 0.2229,
+          "p25": 0.1374,
+          "median": 0.1896,
+          "p75": 0.2817
+        },
+        "ndwi": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": -0.3918,
+          "p25": -0.4382,
+          "median": -0.3899,
+          "p75": -0.3481
+        },
+        "reci": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": 1.0703,
+          "p25": 0.4918,
+          "median": 0.7409,
+          "p75": 1.2741
+        },
+        "ndre": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": 0.2511,
+          "p25": 0.1633,
+          "median": 0.2225,
+          "p75": 0.3164
+        },
+        "ndmi": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": 0.0931,
+          "p25": 0.01,
+          "median": 0.0723,
+          "p75": 0.1597
+        },
+        "lswi": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": 0.0581,
+          "p25": -0.0329,
+          "median": 0.0325,
+          "p75": 0.1341
+        },
+        "savi": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": 0.2217,
+          "p25": 0.1453,
+          "median": 0.1943,
+          "p75": 0.2779
+        },
+        "msi": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": 1.4955,
+          "p25": 1.2036,
+          "median": 1.4247,
+          "p75": 1.6914
+        },
+        "tgi": {
+          "n_obs": 1265,
+          "n_farmers": 121,
+          "mean": -0.9511,
+          "p25": -1.28,
+          "median": -0.8795,
+          "p75": -0.5634
+        },
+        "cig": {
+          "n_obs": 1264,
+          "n_farmers": 121,
+          "mean": 1.7396,
+          "p25": 1.1596,
+          "median": 1.4888,
+          "p75": 2.0628
+        }
+      }
+    },
+    {
+      "stage": "Grand Growth",
+      "farmer_count": 198,
+      "plot_count": 204,
+      "observation_count": 25961,
+      "satellite_obs_count": 3246,
+      "satellite_coverage_pct": 12.5,
+      "mean_tmax": 32.69,
+      "mean_vpd": 1.27,
+      "mean_et": 2.99,
+      "mean_sm_min1": 53.66,
+      "indices": {
+        "ndvi": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": 0.5286,
+          "p25": 0.4306,
+          "median": 0.5405,
+          "p75": 0.6336
+        },
+        "evi": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": 0.3481,
+          "p25": 0.2539,
+          "median": 0.3419,
+          "p75": 0.4302
+        },
+        "ndwi": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": -0.3802,
+          "p25": -0.4222,
+          "median": -0.3761,
+          "p75": -0.3356
+        },
+        "reci": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": 1.6506,
+          "p25": 0.896,
+          "median": 1.3887,
+          "p75": 1.9993
+        },
+        "ndre": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": 0.3659,
+          "p25": 0.2808,
+          "median": 0.3716,
+          "p75": 0.452
+        },
+        "ndmi": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": 0.2079,
+          "p25": 0.1311,
+          "median": 0.2179,
+          "p75": 0.2908
+        },
+        "lswi": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": 0.1827,
+          "p25": 0.0988,
+          "median": 0.1942,
+          "p75": 0.2737
+        },
+        "savi": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": 0.3308,
+          "p25": 0.2511,
+          "median": 0.3297,
+          "p75": 0.4071
+        },
+        "msi": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": 1.2489,
+          "p25": 1.0894,
+          "median": 1.1587,
+          "p75": 1.3069
+        },
+        "tgi": {
+          "n_obs": 3246,
+          "n_farmers": 180,
+          "mean": -1.5265,
+          "p25": -1.9062,
+          "median": -1.4503,
+          "p75": -1.0736
+        },
+        "cig": {
+          "n_obs": 3245,
+          "n_farmers": 180,
+          "mean": 2.495,
+          "p25": 1.6394,
+          "median": 2.2491,
+          "p75": 3.047
+        }
+      }
+    },
+    {
+      "stage": "Ripening & Maturity",
+      "farmer_count": 86,
+      "plot_count": 87,
+      "observation_count": 7408,
+      "satellite_obs_count": 756,
+      "satellite_coverage_pct": 10.21,
+      "mean_tmax": 32.51,
+      "mean_vpd": 0.98,
+      "mean_et": 2.88,
+      "mean_sm_min1": 59.36,
+      "indices": {
+        "ndvi": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 0.6189,
+          "p25": 0.5394,
+          "median": 0.6289,
+          "p75": 0.7125
+        },
+        "evi": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 0.4442,
+          "p25": 0.3717,
+          "median": 0.4408,
+          "p75": 0.5253
+        },
+        "ndwi": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": -0.3879,
+          "p25": -0.4428,
+          "median": -0.3804,
+          "p75": -0.3348
+        },
+        "reci": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 2.1515,
+          "p25": 1.3856,
+          "median": 1.8991,
+          "p75": 2.5426
+        },
+        "ndre": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 0.4529,
+          "p25": 0.3875,
+          "median": 0.4643,
+          "p75": 0.5302
+        },
+        "ndmi": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 0.2972,
+          "p25": 0.2463,
+          "median": 0.3095,
+          "p75": 0.3644
+        },
+        "lswi": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 0.273,
+          "p25": 0.2179,
+          "median": 0.2915,
+          "p75": 0.3472
+        },
+        "savi": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 0.4143,
+          "p25": 0.3447,
+          "median": 0.417,
+          "p75": 0.4877
+        },
+        "msi": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 1.1393,
+          "p25": 1.0574,
+          "median": 1.0977,
+          "p75": 1.1536
+        },
+        "tgi": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": -1.7494,
+          "p25": -2.2656,
+          "median": -1.6248,
+          "p75": -1.2235
+        },
+        "cig": {
+          "n_obs": 756,
+          "n_farmers": 50,
+          "mean": 3.3333,
+          "p25": 2.3023,
+          "median": 3.0043,
+          "p75": 3.9757
+        }
+      }
+    }
+  ],
+  "by_dap_bin": [
+    {
+      "dap_bin": "Pre-Planting (<0)",
+      "farmer_count": 40,
+      "plot_count": 40,
+      "observation_count": 2350,
+      "satellite_obs_count": 93,
+      "satellite_coverage_pct": 3.96,
+      "mean_tmax": 29.43,
+      "mean_vpd": 0.95,
+      "mean_et": 2.83,
+      "mean_sm_min1": 49.82,
+      "indices": {
+        "ndvi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.4358,
+          "p25": 0.2567,
+          "median": 0.4311,
+          "p75": 0.6215
+        },
+        "evi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.2518,
+          "p25": 0.1113,
+          "median": 0.2275,
+          "p75": 0.3685
+        },
+        "ndwi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": -0.4205,
+          "p25": -0.4801,
+          "median": -0.4412,
+          "p75": -0.3929
+        },
+        "reci": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 1.4669,
+          "p25": 0.4314,
+          "median": 0.8815,
+          "p75": 2.1084
+        },
+        "ndre": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.2936,
+          "p25": 0.1527,
+          "median": 0.2394,
+          "p75": 0.445
+        },
+        "ndmi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.1017,
+          "p25": -0.0221,
+          "median": 0.0963,
+          "p75": 0.2119
+        },
+        "lswi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.0736,
+          "p25": -0.066,
+          "median": 0.0652,
+          "p75": 0.1928
+        },
+        "savi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 0.2458,
+          "p25": 0.1218,
+          "median": 0.2119,
+          "p75": 0.3673
+        },
+        "msi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 1.4346,
+          "p25": 1.1317,
+          "median": 1.2775,
+          "p75": 1.7575
+        },
+        "tgi": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": -0.9781,
+          "p25": -1.4027,
+          "median": -0.8927,
+          "p75": -0.4611
+        },
+        "cig": {
+          "n_obs": 93,
+          "n_farmers": 17,
+          "mean": 2.1537,
+          "p25": 1.1517,
+          "median": 1.7592,
+          "p75": 3.0369
+        }
+      }
+    },
+    {
+      "dap_bin": "0-30",
+      "farmer_count": 62,
+      "plot_count": 64,
+      "observation_count": 1593,
+      "satellite_obs_count": 200,
+      "satellite_coverage_pct": 12.55,
+      "mean_tmax": 29.4,
+      "mean_vpd": 1.09,
+      "mean_et": 3.01,
+      "mean_sm_min1": 50.68,
+      "indices": {
+        "ndvi": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": 0.309,
+          "p25": 0.2163,
+          "median": 0.2606,
+          "p75": 0.3324
+        },
+        "evi": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": 0.1573,
+          "p25": 0.0947,
+          "median": 0.1196,
+          "p75": 0.1705
+        },
+        "ndwi": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": -0.3923,
+          "p25": -0.4598,
+          "median": -0.4087,
+          "p75": -0.342
+        },
+        "reci": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": 0.7919,
+          "p25": 0.3273,
+          "median": 0.4634,
+          "p75": 0.7973
+        },
+        "ndre": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": 0.1853,
+          "p25": 0.1183,
+          "median": 0.1532,
+          "p75": 0.2034
+        },
+        "ndmi": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": 0.0339,
+          "p25": -0.0572,
+          "median": -0.006,
+          "p75": 0.0972
+        },
+        "lswi": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": -0.0099,
+          "p25": -0.0986,
+          "median": -0.0475,
+          "p75": 0.0534
+        },
+        "savi": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": 0.1602,
+          "p25": 0.1016,
+          "median": 0.1262,
+          "p75": 0.1637
+        },
+        "msi": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": 1.7297,
+          "p25": 1.388,
+          "median": 1.739,
+          "p75": 1.9887
+        },
+        "tgi": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": -0.6825,
+          "p25": -0.8165,
+          "median": -0.5398,
+          "p75": -0.3215
+        },
+        "cig": {
+          "n_obs": 200,
+          "n_farmers": 38,
+          "mean": 1.4197,
+          "p25": 0.9474,
+          "median": 1.1477,
+          "p75": 1.4847
+        }
+      }
+    },
+    {
+      "dap_bin": "31-60",
+      "farmer_count": 108,
+      "plot_count": 111,
+      "observation_count": 2554,
+      "satellite_obs_count": 368,
+      "satellite_coverage_pct": 14.41,
+      "mean_tmax": 31.21,
+      "mean_vpd": 1.19,
+      "mean_et": 3.17,
+      "mean_sm_min1": 61.68,
+      "indices": {
+        "ndvi": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": 0.3346,
+          "p25": 0.2376,
+          "median": 0.3058,
+          "p75": 0.3901
+        },
+        "evi": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": 0.1782,
+          "p25": 0.1108,
+          "median": 0.1485,
+          "p75": 0.2131
+        },
+        "ndwi": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": -0.3954,
+          "p25": -0.4465,
+          "median": -0.4033,
+          "p75": -0.3514
+        },
+        "reci": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": 0.8148,
+          "p25": 0.3833,
+          "median": 0.5788,
+          "p75": 1.0872
+        },
+        "ndre": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": 0.2048,
+          "p25": 0.1357,
+          "median": 0.1802,
+          "p75": 0.235
+        },
+        "ndmi": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": 0.0526,
+          "p25": -0.0204,
+          "median": 0.0282,
+          "p75": 0.1069
+        },
+        "lswi": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": 0.0115,
+          "p25": -0.0703,
+          "median": -0.0154,
+          "p75": 0.0717
+        },
+        "savi": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": 0.1807,
+          "p25": 0.1194,
+          "median": 0.1562,
+          "p75": 0.2111
+        },
+        "msi": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": 1.6298,
+          "p25": 1.3385,
+          "median": 1.6078,
+          "p75": 1.868
+        },
+        "tgi": {
+          "n_obs": 368,
+          "n_farmers": 68,
+          "mean": -0.7538,
+          "p25": -1.0293,
+          "median": -0.6308,
+          "p75": -0.397
+        },
+        "cig": {
+          "n_obs": 367,
+          "n_farmers": 68,
+          "mean": 1.488,
+          "p25": 1.0433,
+          "median": 1.3146,
+          "p75": 1.6874
+        }
+      }
+    },
+    {
+      "dap_bin": "61-90",
+      "farmer_count": 136,
+      "plot_count": 139,
+      "observation_count": 3545,
+      "satellite_obs_count": 575,
+      "satellite_coverage_pct": 16.22,
+      "mean_tmax": 33.16,
+      "mean_vpd": 1.44,
+      "mean_et": 3.32,
+      "mean_sm_min1": 62.06,
+      "indices": {
+        "ndvi": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 0.3839,
+          "p25": 0.2804,
+          "median": 0.3557,
+          "p75": 0.4799
+        },
+        "evi": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 0.2168,
+          "p25": 0.1401,
+          "median": 0.1876,
+          "p75": 0.2653
+        },
+        "ndwi": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": -0.3895,
+          "p25": -0.4355,
+          "median": -0.3892,
+          "p75": -0.3473
+        },
+        "reci": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 1.0034,
+          "p25": 0.4901,
+          "median": 0.7371,
+          "p75": 1.2295
+        },
+        "ndre": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 0.2465,
+          "p25": 0.1676,
+          "median": 0.222,
+          "p75": 0.3023
+        },
+        "ndmi": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 0.087,
+          "p25": 0.0121,
+          "median": 0.0682,
+          "p75": 0.1397
+        },
+        "lswi": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 0.0542,
+          "p25": -0.0297,
+          "median": 0.0284,
+          "p75": 0.1131
+        },
+        "savi": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 0.2164,
+          "p25": 0.1499,
+          "median": 0.1912,
+          "p75": 0.261
+        },
+        "msi": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 1.4967,
+          "p25": 1.2225,
+          "median": 1.4203,
+          "p75": 1.6582
+        },
+        "tgi": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": -0.9128,
+          "p25": -1.1698,
+          "median": -0.8426,
+          "p75": -0.5499
+        },
+        "cig": {
+          "n_obs": 575,
+          "n_farmers": 103,
+          "mean": 1.6876,
+          "p25": 1.1414,
+          "median": 1.4693,
+          "p75": 2.0231
+        }
+      }
+    },
+    {
+      "dap_bin": "91-120",
+      "farmer_count": 157,
+      "plot_count": 161,
+      "observation_count": 4294,
+      "satellite_obs_count": 771,
+      "satellite_coverage_pct": 17.96,
+      "mean_tmax": 34.41,
+      "mean_vpd": 1.6,
+      "mean_et": 3.38,
+      "mean_sm_min1": 55.23,
+      "indices": {
+        "ndvi": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 0.4455,
+          "p25": 0.34,
+          "median": 0.4358,
+          "p75": 0.544
+        },
+        "evi": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 0.2689,
+          "p25": 0.1794,
+          "median": 0.2508,
+          "p75": 0.3443
+        },
+        "ndwi": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": -0.3879,
+          "p25": -0.4332,
+          "median": -0.3813,
+          "p75": -0.3457
+        },
+        "reci": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 1.2893,
+          "p25": 0.6211,
+          "median": 0.9331,
+          "p75": 1.5087
+        },
+        "ndre": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 0.2954,
+          "p25": 0.2097,
+          "median": 0.2832,
+          "p75": 0.3666
+        },
+        "ndmi": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 0.133,
+          "p25": 0.0531,
+          "median": 0.1202,
+          "p75": 0.1974
+        },
+        "lswi": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 0.1023,
+          "p25": 0.0175,
+          "median": 0.0934,
+          "p75": 0.1748
+        },
+        "savi": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 0.2635,
+          "p25": 0.1865,
+          "median": 0.2493,
+          "p75": 0.3298
+        },
+        "msi": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 1.3737,
+          "p25": 1.154,
+          "median": 1.2748,
+          "p75": 1.4944
+        },
+        "tgi": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": -1.2148,
+          "p25": -1.5655,
+          "median": -1.171,
+          "p75": -0.819
+        },
+        "cig": {
+          "n_obs": 771,
+          "n_farmers": 128,
+          "mean": 1.9737,
+          "p25": 1.317,
+          "median": 1.69,
+          "p75": 2.3341
+        }
+      }
+    },
+    {
+      "dap_bin": "121-150",
+      "farmer_count": 177,
+      "plot_count": 182,
+      "observation_count": 4954,
+      "satellite_obs_count": 800,
+      "satellite_coverage_pct": 16.15,
+      "mean_tmax": 34.43,
+      "mean_vpd": 1.64,
+      "mean_et": 3.29,
+      "mean_sm_min1": 51.61,
+      "indices": {
+        "ndvi": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 0.4908,
+          "p25": 0.4019,
+          "median": 0.4985,
+          "p75": 0.586
+        },
+        "evi": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 0.3131,
+          "p25": 0.2332,
+          "median": 0.3082,
+          "p75": 0.3856
+        },
+        "ndwi": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": -0.3826,
+          "p25": -0.4196,
+          "median": -0.3768,
+          "p75": -0.3417
+        },
+        "reci": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 1.4487,
+          "p25": 0.7671,
+          "median": 1.1397,
+          "p75": 1.7117
+        },
+        "ndre": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 0.3321,
+          "p25": 0.2592,
+          "median": 0.3331,
+          "p75": 0.4054
+        },
+        "ndmi": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 0.1718,
+          "p25": 0.1056,
+          "median": 0.1721,
+          "p75": 0.2431
+        },
+        "lswi": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 0.1451,
+          "p25": 0.0731,
+          "median": 0.1431,
+          "p75": 0.2208
+        },
+        "savi": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 0.3013,
+          "p25": 0.2334,
+          "median": 0.3001,
+          "p75": 0.3664
+        },
+        "msi": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 1.2991,
+          "p25": 1.1228,
+          "median": 1.2057,
+          "p75": 1.3811
+        },
+        "tgi": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": -1.4322,
+          "p25": -1.7706,
+          "median": -1.3814,
+          "p75": -1.062
+        },
+        "cig": {
+          "n_obs": 800,
+          "n_farmers": 144,
+          "mean": 2.1998,
+          "p25": 1.5231,
+          "median": 2.0395,
+          "p75": 2.6344
+        }
+      }
+    },
+    {
+      "dap_bin": "151-180",
+      "farmer_count": 189,
+      "plot_count": 195,
+      "observation_count": 5393,
+      "satellite_obs_count": 751,
+      "satellite_coverage_pct": 13.93,
+      "mean_tmax": 33.39,
+      "mean_vpd": 1.39,
+      "mean_et": 3.08,
+      "mean_sm_min1": 49.89,
+      "indices": {
+        "ndvi": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": 0.5409,
+          "p25": 0.4585,
+          "median": 0.5529,
+          "p75": 0.6432
+        },
+        "evi": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": 0.3652,
+          "p25": 0.2783,
+          "median": 0.3659,
+          "p75": 0.4551
+        },
+        "ndwi": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": -0.3768,
+          "p25": -0.4176,
+          "median": -0.3709,
+          "p75": -0.3326
+        },
+        "reci": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": 1.7255,
+          "p25": 0.957,
+          "median": 1.3985,
+          "p75": 2.0521
+        },
+        "ndre": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": 0.3725,
+          "p25": 0.3019,
+          "median": 0.3797,
+          "p75": 0.4536
+        },
+        "ndmi": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": 0.2204,
+          "p25": 0.1609,
+          "median": 0.2358,
+          "p75": 0.2898
+        },
+        "lswi": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": 0.1938,
+          "p25": 0.1324,
+          "median": 0.2087,
+          "p75": 0.2669
+        },
+        "savi": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": 0.3451,
+          "p25": 0.2716,
+          "median": 0.349,
+          "p75": 0.4219
+        },
+        "msi": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": 1.2403,
+          "p25": 1.091,
+          "median": 1.1554,
+          "p75": 1.2712
+        },
+        "tgi": {
+          "n_obs": 751,
+          "n_farmers": 154,
+          "mean": -1.7005,
+          "p25": -2.1499,
+          "median": -1.6755,
+          "p75": -1.2107
+        },
+        "cig": {
+          "n_obs": 750,
+          "n_farmers": 154,
+          "mean": 2.5229,
+          "p25": 1.6969,
+          "median": 2.3115,
+          "p75": 3.1289
+        }
+      }
+    },
+    {
+      "dap_bin": "181-210",
+      "farmer_count": 191,
+      "plot_count": 194,
+      "observation_count": 5472,
+      "satellite_obs_count": 547,
+      "satellite_coverage_pct": 10.0,
+      "mean_tmax": 31.58,
+      "mean_vpd": 1.09,
+      "mean_et": 2.77,
+      "mean_sm_min1": 53.27,
+      "indices": {
+        "ndvi": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 0.5735,
+          "p25": 0.4914,
+          "median": 0.5913,
+          "p75": 0.6716
+        },
+        "evi": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 0.3847,
+          "p25": 0.2953,
+          "median": 0.3767,
+          "p75": 0.4823
+        },
+        "ndwi": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": -0.3885,
+          "p25": -0.4359,
+          "median": -0.3804,
+          "p75": -0.337
+        },
+        "reci": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 1.8829,
+          "p25": 1.2016,
+          "median": 1.6091,
+          "p75": 2.2289
+        },
+        "ndre": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 0.401,
+          "p25": 0.3241,
+          "median": 0.4121,
+          "p75": 0.4865
+        },
+        "ndmi": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 0.2405,
+          "p25": 0.1753,
+          "median": 0.2598,
+          "p75": 0.3204
+        },
+        "lswi": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 0.2165,
+          "p25": 0.145,
+          "median": 0.2413,
+          "p75": 0.3015
+        },
+        "savi": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 0.3642,
+          "p25": 0.2876,
+          "median": 0.3675,
+          "p75": 0.4508
+        },
+        "msi": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 1.1942,
+          "p25": 1.0745,
+          "median": 1.1147,
+          "p75": 1.2145
+        },
+        "tgi": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": -1.6928,
+          "p25": -2.102,
+          "median": -1.6347,
+          "p75": -1.2056
+        },
+        "cig": {
+          "n_obs": 547,
+          "n_farmers": 137,
+          "mean": 2.8913,
+          "p25": 1.917,
+          "median": 2.6195,
+          "p75": 3.4387
+        }
+      }
+    },
+    {
+      "dap_bin": "211-240",
+      "farmer_count": 179,
+      "plot_count": 181,
+      "observation_count": 4966,
+      "satellite_obs_count": 411,
+      "satellite_coverage_pct": 8.28,
+      "mean_tmax": 31.2,
+      "mean_vpd": 0.97,
+      "mean_et": 2.72,
+      "mean_sm_min1": 56.76,
+      "indices": {
+        "ndvi": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 0.5644,
+          "p25": 0.4676,
+          "median": 0.5905,
+          "p75": 0.6588
+        },
+        "evi": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 0.3821,
+          "p25": 0.2934,
+          "median": 0.3708,
+          "p75": 0.4587
+        },
+        "ndwi": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": -0.3721,
+          "p25": -0.4167,
+          "median": -0.3767,
+          "p75": -0.3313
+        },
+        "reci": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 1.8193,
+          "p25": 1.1275,
+          "median": 1.6245,
+          "p75": 2.1534
+        },
+        "ndre": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 0.4016,
+          "p25": 0.3195,
+          "median": 0.4139,
+          "p75": 0.49
+        },
+        "ndmi": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 0.2482,
+          "p25": 0.1722,
+          "median": 0.2701,
+          "p75": 0.3251
+        },
+        "lswi": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 0.2262,
+          "p25": 0.1467,
+          "median": 0.252,
+          "p75": 0.3076
+        },
+        "savi": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 0.3579,
+          "p25": 0.2843,
+          "median": 0.357,
+          "p75": 0.4292
+        },
+        "msi": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 1.1919,
+          "p25": 1.0667,
+          "median": 1.1223,
+          "p75": 1.2233
+        },
+        "tgi": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": -1.5465,
+          "p25": -1.8908,
+          "median": -1.4739,
+          "p75": -1.083
+        },
+        "cig": {
+          "n_obs": 411,
+          "n_farmers": 98,
+          "mean": 2.7497,
+          "p25": 1.8492,
+          "median": 2.5873,
+          "p75": 3.3053
+        }
+      }
+    },
+    {
+      "dap_bin": "241-270",
+      "farmer_count": 113,
+      "plot_count": 114,
+      "observation_count": 2963,
+      "satellite_obs_count": 337,
+      "satellite_coverage_pct": 11.37,
+      "mean_tmax": 32.08,
+      "mean_vpd": 1.02,
+      "mean_et": 2.9,
+      "mean_sm_min1": 57.72,
+      "indices": {
+        "ndvi": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 0.5713,
+          "p25": 0.4763,
+          "median": 0.5841,
+          "p75": 0.6588
+        },
+        "evi": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 0.3873,
+          "p25": 0.3133,
+          "median": 0.3835,
+          "p75": 0.4502
+        },
+        "ndwi": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": -0.3732,
+          "p25": -0.4236,
+          "median": -0.3736,
+          "p75": -0.3208
+        },
+        "reci": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 1.91,
+          "p25": 1.1823,
+          "median": 1.648,
+          "p75": 2.1679
+        },
+        "ndre": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 0.4157,
+          "p25": 0.329,
+          "median": 0.4271,
+          "p75": 0.4884
+        },
+        "ndmi": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 0.2553,
+          "p25": 0.1986,
+          "median": 0.2688,
+          "p75": 0.323
+        },
+        "lswi": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 0.2355,
+          "p25": 0.1663,
+          "median": 0.2543,
+          "p75": 0.31
+        },
+        "savi": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 0.3623,
+          "p25": 0.2911,
+          "median": 0.3576,
+          "p75": 0.4254
+        },
+        "msi": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 1.1712,
+          "p25": 1.0534,
+          "median": 1.0977,
+          "p75": 1.2102
+        },
+        "tgi": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": -1.3966,
+          "p25": -1.6813,
+          "median": -1.2154,
+          "p75": -0.9751
+        },
+        "cig": {
+          "n_obs": 337,
+          "n_farmers": 70,
+          "mean": 2.8529,
+          "p25": 1.8992,
+          "median": 2.6516,
+          "p75": 3.3989
+        }
+      }
+    },
+    {
+      "dap_bin": "271-300",
+      "farmer_count": 86,
+      "plot_count": 87,
+      "observation_count": 2213,
+      "satellite_obs_count": 290,
+      "satellite_coverage_pct": 13.1,
+      "mean_tmax": 33.27,
+      "mean_vpd": 1.18,
+      "mean_et": 3.06,
+      "mean_sm_min1": 57.43,
+      "indices": {
+        "ndvi": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 0.5689,
+          "p25": 0.4863,
+          "median": 0.583,
+          "p75": 0.6612
+        },
+        "evi": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 0.3841,
+          "p25": 0.3095,
+          "median": 0.388,
+          "p75": 0.4433
+        },
+        "ndwi": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": -0.3809,
+          "p25": -0.4187,
+          "median": -0.3717,
+          "p75": -0.335
+        },
+        "reci": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 1.9309,
+          "p25": 1.1957,
+          "median": 1.629,
+          "p75": 2.1531
+        },
+        "ndre": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 0.4156,
+          "p25": 0.3397,
+          "median": 0.4331,
+          "p75": 0.4932
+        },
+        "ndmi": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 0.2577,
+          "p25": 0.1898,
+          "median": 0.2767,
+          "p75": 0.3207
+        },
+        "lswi": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 0.2335,
+          "p25": 0.1587,
+          "median": 0.2591,
+          "p75": 0.3063
+        },
+        "savi": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 0.3627,
+          "p25": 0.3,
+          "median": 0.3688,
+          "p75": 0.4223
+        },
+        "msi": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 1.1826,
+          "p25": 1.0566,
+          "median": 1.1046,
+          "p75": 1.1897
+        },
+        "tgi": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": -1.3731,
+          "p25": -1.5883,
+          "median": -1.2575,
+          "p75": -1.0371
+        },
+        "cig": {
+          "n_obs": 290,
+          "n_farmers": 49,
+          "mean": 2.8802,
+          "p25": 1.9609,
+          "median": 2.7356,
+          "p75": 3.4277
+        }
+      }
+    },
+    {
+      "dap_bin": "301-365",
+      "farmer_count": 59,
+      "plot_count": 60,
+      "observation_count": 3127,
+      "satellite_obs_count": 401,
+      "satellite_coverage_pct": 12.82,
+      "mean_tmax": 33.61,
+      "mean_vpd": 1.06,
+      "mean_et": 3.02,
+      "mean_sm_min1": 58.39,
+      "indices": {
+        "ndvi": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 0.6451,
+          "p25": 0.5751,
+          "median": 0.651,
+          "p75": 0.7299
+        },
+        "evi": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 0.4692,
+          "p25": 0.3969,
+          "median": 0.4706,
+          "p75": 0.5384
+        },
+        "ndwi": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": -0.3958,
+          "p25": -0.4553,
+          "median": -0.3897,
+          "p75": -0.3421
+        },
+        "reci": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 2.2687,
+          "p25": 1.4642,
+          "median": 2.0496,
+          "p75": 2.6474
+        },
+        "ndre": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 0.4729,
+          "p25": 0.4077,
+          "median": 0.4877,
+          "p75": 0.5448
+        },
+        "ndmi": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 0.3168,
+          "p25": 0.2714,
+          "median": 0.3292,
+          "p75": 0.3686
+        },
+        "lswi": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 0.2929,
+          "p25": 0.2413,
+          "median": 0.3114,
+          "p75": 0.3531
+        },
+        "savi": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 0.439,
+          "p25": 0.3745,
+          "median": 0.4448,
+          "p75": 0.5009
+        },
+        "msi": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 1.1234,
+          "p25": 1.0652,
+          "median": 1.1004,
+          "p75": 1.1467
+        },
+        "tgi": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": -1.9058,
+          "p25": -2.3666,
+          "median": -1.814,
+          "p75": -1.4293
+        },
+        "cig": {
+          "n_obs": 401,
+          "n_farmers": 43,
+          "mean": 3.562,
+          "p25": 2.5021,
+          "median": 3.2907,
+          "p75": 4.3737
+        }
+      }
+    },
+    {
+      "dap_bin": "366+",
+      "farmer_count": 41,
+      "plot_count": 41,
+      "observation_count": 2068,
+      "satellite_obs_count": 65,
+      "satellite_coverage_pct": 3.14,
+      "mean_tmax": 30.14,
+      "mean_vpd": 0.64,
+      "mean_et": 2.48,
+      "mean_sm_min1": 62.98,
+      "indices": {
+        "ndvi": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 0.6805,
+          "p25": 0.6079,
+          "median": 0.685,
+          "p75": 0.7654
+        },
+        "evi": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 0.5578,
+          "p25": 0.501,
+          "median": 0.5973,
+          "p75": 0.6274
+        },
+        "ndwi": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": -0.3708,
+          "p25": -0.4629,
+          "median": -0.3424,
+          "p75": -0.2881
+        },
+        "reci": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 2.4125,
+          "p25": 1.6466,
+          "median": 2.2709,
+          "p75": 3.0049
+        },
+        "ndre": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 0.4961,
+          "p25": 0.4478,
+          "median": 0.5072,
+          "p75": 0.5679
+        },
+        "ndmi": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 0.3524,
+          "p25": 0.3212,
+          "median": 0.3728,
+          "p75": 0.397
+        },
+        "lswi": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 0.3268,
+          "p25": 0.2838,
+          "median": 0.3455,
+          "p75": 0.3786
+        },
+        "savi": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 0.4916,
+          "p25": 0.4446,
+          "median": 0.5164,
+          "p75": 0.5661
+        },
+        "msi": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 1.0446,
+          "p25": 1.001,
+          "median": 1.0485,
+          "p75": 1.1016
+        },
+        "tgi": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": -2.4632,
+          "p25": -2.891,
+          "median": -2.463,
+          "p75": -2.0663
+        },
+        "cig": {
+          "n_obs": 65,
+          "n_farmers": 25,
+          "mean": 3.9443,
+          "p25": 2.528,
+          "median": 3.2076,
+          "p75": 4.9906
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "summary": {
+    "raw_rows_read": 45865,
+    "farm_plot_daily_rows": 45492,
+    "weather_station_rows": 373,
+    "unique_plot_date_pairs": 45865,
+    "duplicate_plot_date_collisions": 0,
+    "distinct_farmers_total": 204,
+    "distinct_farmers_original_id": 198,
+    "distinct_farmers_quarantined_blank_id": 6,
+    "distinct_farm_plots": 211,
+    "multi_plot_farmer_count": 6,
+    "date_min": "2025-04-25",
+    "date_max": "2026-08-27",
+    "sensor_st_zero_flagged": 37,
+    "sensor_sm1_zero_flagged": 258,
+    "irrigation_outlier_flagged": 226,
+    "vegetation_range_flagged": 1,
+    "non_sugarcane_pest_flagged": 32,
+    "valid_sugarcane_pest_alerts": 4556,
+    "satellite_observed_rows": 5609,
+    "soil_lab_available_farmers": 151,
+    "soil_lab_missing_farmers": 53,
+    "parquet_exported": true
+  },
+  "excluded_columns": {
+    "empty_columns": [
+      "Initial Year Yield (Previous Year Yield)",
+      "Final Year Yield (Current Year Yield)",
+      "Electrical_Conductivity_dS_m",
+      "Organic_Carbon_Percent"
+    ],
+    "constant_columns": [
+      "Crop",
+      "Crop_Variety",
+      "Target_Yield_MT_Acre",
+      "Harvest_Date",
+      "Soil_Type",
+      "Irrigation_Method",
+      "Drip_Efficiency",
+      "Emitter_Count",
+      "Emitter_Spacing_m",
+      "Drip_Flow_Rate_LPH",
+      "Lateral_Spacing_m",
+      "Available_Sodium_meq_100g",
+      "Free_Lime_CaCO3_Percent",
+      "Iron_ppm",
+      "Manganese_ppm",
+      "Zinc_ppm",
+      "Copper_ppm",
+      "Sulphur_ppm",
+      "Boron_ppm"
+    ],
+    "pii_columns_isolated": [
+      "Farmer_Name",
+      "Mobile_Number",
+      "Latitude",
+      "Longitude"
+    ]
+  },
+  "active_feature_groups": {
+    "weather_numeric": [
+      "T_min",
+      "T_max",
+      "H_min",
+      "H_max",
+      "P_min",
+      "P_max",
+      "WS_min",
+      "WS_max",
+      "LW_min",
+      "LW_max",
+      "Lux_min",
+      "Lux_max",
+      "Si_min",
+      "Si_max",
+      "Rainfall_mm",
+      "Wind_direction",
+      "VPD",
+      "GDD",
+      "ET"
+    ],
+    "soil_sensor": [
+      "ST_min",
+      "ST_max",
+      "SM_min1",
+      "SM_max1",
+      "SM_min2",
+      "SM_max2"
+    ],
+    "soil_lab_active": [
+      "Soil_pH",
+      "Available_Nitrogen_kg_ha",
+      "Available_Phosphorus_kg_ha",
+      "Available_Potassium_kg_ha"
+    ],
+    "vegetation_indices": [
+      "NDVI",
+      "EVI",
+      "NDWI",
+      "RECI",
+      "NDRE",
+      "NDMI",
+      "LSWI",
+      "SAVI",
+      "MSI",
+      "TGI",
+      "CIG"
+    ],
+    "nutrient_inputs": [
+      "N",
+      "P",
+      "K",
+      "S",
+      "Ca",
+      "Mg",
+      "Fe"
+    ]
+  }
+}
